@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="pt-AO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Kanda IA · Títulos repartidos para a capa (Ed. 36)</title>
+<style>
+:root{
+  --paper:#f4eedf;
+  --paper2:#fffaf0;
+  --navy:#12204a;
+  --navy2:#33406a;
+  --blue:#0078bf;
+  --yel:#ffe800;
+  --pink:#ff48b0;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  background:var(--paper);
+  color:var(--navy);
+  font-family:var(--sans);
+  line-height:1.45;
+  padding:20px 16px 40px;
+}
+.wrap{max-width:1040px;margin:0 auto}
+header{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  align-items:center;
+  gap:14px;
+  padding-bottom:16px;
+  margin-bottom:22px;
+  border-bottom:4px solid var(--navy);
+}
+h1{
+  font-size:clamp(24px,4vw,34px);
+  line-height:1.08;
+  letter-spacing:-0.01em;
+  text-transform:uppercase;
+}
+.subtitle{
+  font:600 14px/1.35 var(--mono);
+  color:var(--navy2);
+  margin-top:4px;
+}
+.toggle-bar{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  background:var(--yel);
+  color:var(--navy);
+  border:3px solid var(--navy);
+  box-shadow:5px 5px 0 var(--pink);
+  padding:11px 15px;
+  font:700 13px/1.25 var(--mono);
+  cursor:pointer;
+  user-select:none;
+}
+.toggle-bar input{
+  width:18px;
+  height:18px;
+  cursor:pointer;
+  accent-color:var(--navy);
+  flex:none;
+}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:22px;
+}
+@media (max-width:720px){
+  .grid{grid-template-columns:1fr;gap:18px}
+}
+figure{
+  background:var(--paper2);
+  border:3px solid var(--navy);
+  box-shadow:7px 7px 0 var(--navy);
+  padding:12px;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+.meta{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:8px;
+  flex-wrap:wrap;
+}
+.badge{
+  display:inline-block;
+  background:var(--navy);
+  color:var(--yel);
+  border:2px solid var(--navy);
+  box-shadow:3px 3px 0 var(--pink);
+  padding:5px 10px;
+  font:700 13px/1 var(--mono);
+  letter-spacing:.03em;
+}
+.tag{
+  font:700 12px/1 var(--mono);
+  color:var(--blue);
+  text-transform:uppercase;
+  letter-spacing:.06em;
+}
+figcaption{
+  font-size:14px;
+  color:var(--navy2);
+  font-weight:600;
+}
+.frame{
+  position:relative;
+  overflow:hidden;
+  background:var(--navy);
+  border:2px solid var(--navy);
+  aspect-ratio:4/5;
+  margin:0 auto;
+  width:100%;
+  transition:aspect-ratio .18s ease,width .18s ease,border-radius .18s ease;
+}
+.frame img{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center center;
+}
+.ig-badge{
+  display:none;
+  position:absolute;
+  top:12px;
+  right:12px;
+  filter:drop-shadow(0 2px 5px rgba(0,0,0,.55));
+  pointer-events:none;
+}
+body.grid-crop .frame{
+  aspect-ratio:3/4;
+  width:93.75%;
+  border-radius:10px;
+  box-shadow:0 0 0 3px rgba(255,72,176,.8);
+}
+body.grid-crop .ig-badge{display:block}
+body.grid-crop{background:#0f1419;color:#f5f7fa}
+body.grid-crop header{border-bottom-color:#2b3440}
+body.grid-crop .subtitle{color:#b9c4d1}
+body.grid-crop figure{background:#18202a;border-color:#2b3440;box-shadow:none}
+body.grid-crop figcaption{color:#d0d8e2}
+body.grid-crop .tag{color:var(--yel)}
+footer{
+  margin-top:26px;
+  padding-top:14px;
+  border-top:2px solid currentColor;
+  opacity:.78;
+  font:600 12px/1.4 var(--mono);
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:8px;
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Capa do Carrossel · Títulos repartidos</h1>
+      <div class="subtitle">Kanda IA · Edição 36 · Mistura de fontes Riso (Sans, Cond e Mono)</div>
+    </div>
+    <label class="toggle-bar">
+      <input type="checkbox" id="cropToggle">
+      <span>Simular corte 3:4 da grelha do Instagram</span>
+    </label>
+  </header>
+
+  <main class="grid">
+    <figure>
+      <div class="meta">
+        <span class="badge">V1 · O que se passa no mundo da [IA]</span>
+        <span class="tag">Selo rosa</span>
+      </div>
+      <div class="frame">
+        <img src="v1-o-que-se-passa.png" alt="V1: O que se passa no mundo da IA">
+        <div class="ig-badge" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="26" height="26">
+            <rect x="7" y="7" width="17" height="17" rx="4" fill="none" stroke="#ffffff" stroke-width="2.6"/>
+            <rect x="3" y="3" width="17" height="17" rx="4" fill="#ffffff"/>
+          </svg>
+        </div>
+      </div>
+      <figcaption>«O que se passa» leve em Kanda Sans, seguido de «NO MUNDO DA» condensado amarelo e «IA» num selo rosa inclinado.</figcaption>
+    </figure>
+
+    <figure>
+      <div class="meta">
+        <span class="badge">V2 · A actualidade da IA | Regiões</span>
+        <span class="tag">2 andares</span>
+      </div>
+      <div class="frame">
+        <img src="v2-actualidade-da-ia.png" alt="V2: A actualidade da IA">
+        <div class="ig-badge" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="26" height="26">
+            <rect x="7" y="7" width="17" height="17" rx="4" fill="none" stroke="#ffffff" stroke-width="2.6"/>
+            <rect x="3" y="3" width="17" height="17" rx="4" fill="#ffffff"/>
+          </svg>
+        </div>
+      </div>
+      <figcaption>Composição de revista em dois andares com filete vertical rosa a ligar «DA IA» às regiões e à data, fechada com dupla faixa amarelo/rosa.</figcaption>
+    </figure>
+
+    <figure>
+      <div class="meta">
+        <span class="badge">V3 · O que mexe na [IA]</span>
+        <span class="tag">Misto + Mono</span>
+      </div>
+      <div class="frame">
+        <img src="v3-o-que-mexe-na-ia.png" alt="V3: O que mexe na IA">
+        <div class="ig-badge" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="26" height="26">
+            <rect x="7" y="7" width="17" height="17" rx="4" fill="none" stroke="#ffffff" stroke-width="2.6"/>
+            <rect x="3" y="3" width="17" height="17" rx="4" fill="#ffffff"/>
+          </svg>
+        </div>
+      </div>
+      <figcaption>Frase falada com contraste de pesos («O que» e «na» em Sans fino, «MEXE» em Cond amarelo e «IA» em selo azul), com regiões em mono.</figcaption>
+    </figure>
+
+    <figure>
+      <div class="meta">
+        <span class="badge">V4 · [ANGOLA] · ÁFRICA e MUNDO</span>
+        <span class="tag">Geografia</span>
+      </div>
+      <div class="frame">
+        <img src="v4-angola-africa-mundo.png" alt="V4: A actualidade da IA — Angola, África e Mundo">
+        <div class="ig-badge" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="26" height="26">
+            <rect x="7" y="7" width="17" height="17" rx="4" fill="none" stroke="#ffffff" stroke-width="2.6"/>
+            <rect x="3" y="3" width="17" height="17" rx="4" fill="#ffffff"/>
+          </svg>
+        </div>
+      </div>
+      <figcaption>Kicker mono «A ACTUALIDADE DA IA» acima da faixa geográfica, com «ANGOLA» num selo amarelo inclinado e «e» minúsculo em Sans fino.</figcaption>
+    </figure>
+  </main>
+
+  <footer>
+    <span>#KandaIA · kandaia.ao</span>
+    <span>Pré-visualização privada (noindex)</span>
+  </footer>
+</div>
+<script>
+const cropToggle = document.getElementById('cropToggle');
+cropToggle.addEventListener('change', () => {
+  document.body.classList.toggle('grid-crop', cropToggle.checked);
+});
+</script>
+</body>
+</html>
