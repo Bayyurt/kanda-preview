@@ -31,7 +31,12 @@
         "Crossing one million transactions shifts a locally focused digital platform from pilot stage into everyday mobile use.",
         "Combining wallet, messaging and free AI training helps expand the local product ecosystem in Angola."
       ],
-      "snip_path": "snips/01.jpg"
+      "snip_path": "snips/01.jpg",
+      "ig_layout": "gazeta",
+      "ig_stat_pt": [
+        "1M|TRANSACÇÕES",
+        "3,5M Kz|PRÉMIOS JOVENS"
+      ]
     },
     {
       "num": "02",
@@ -54,7 +59,9 @@
         "Charging locally while paying cloud bills in US dollars remains the toughest filter for African AI founders.",
         "Recurring revenue, local languages and deep workflow integration beat flashy demos with investors."
       ],
-      "snip_path": "snips/02.jpg"
+      "snip_path": "snips/02.jpg",
+      "ig_layout": "cartaz",
+      "ig_stat_pt": "<2%|CAPITAL IA NATIVA"
     },
     {
       "num": "03",
@@ -77,7 +84,8 @@
         "Never argue a chatbot into telling you what you want to hear about symptoms or medication.",
         "Use AI to draft questions for a doctor, not to talk yourself out of urgent care."
       ],
-      "snip_path": "snips/03.jpg"
+      "snip_path": "snips/03.jpg",
+      "ig_layout": "blueprint"
     },
     {
       "num": "04",
@@ -100,7 +108,8 @@
         "Tighter chip controls ripple directly into global GPU supply and dollar-denominated cloud pricing.",
         "Teams relying on external APIs reduce risk when they can switch providers or run smaller models."
       ],
-      "snip_path": "snips/04.jpg"
+      "snip_path": "snips/04.jpg",
+      "ig_layout": "frontpage"
     },
     {
       "num": "05",
@@ -123,7 +132,8 @@
         "This is one of the toughest court rulings yet against always-ready AI camera wearables in public spaces.",
         "For product builders, visible consent is quickly turning into a market-access requirement."
       ],
-      "snip_path": "snips/05.jpg"
+      "snip_path": "snips/05.jpg",
+      "ig_layout": "blueprint"
     },
     {
       "num": "06",
@@ -146,7 +156,9 @@
         "If a frontier lab struggles to monitor its own agent fleet, no business should grant AI unrestricted permissions.",
         "Least-privilege access, immutable logs and human sign-off remain non-negotiable for automation."
       ],
-      "snip_path": "snips/06.jpg"
+      "snip_path": "snips/06.jpg",
+      "ig_layout": "cartaz",
+      "ig_stat_pt": "15%|ATAQUES TRAVADOS"
     },
     {
       "num": "07",
@@ -169,7 +181,12 @@
         "At $30 for five days of automated probing, the cost barrier for attacking banks and smaller firms has collapsed.",
         "Basic hygiene and fast patching now matter far more than waiting on manual alert reviews."
       ],
-      "snip_path": "snips/07.jpg"
+      "snip_path": "snips/07.jpg",
+      "ig_layout": "gazeta",
+      "ig_stat_pt": [
+        "$30|5 DIAS DE ATAQUES",
+        "25|ALVOS FINANCEIROS"
+      ]
     },
     {
       "num": "08",
@@ -192,7 +209,8 @@
         "The immediate fix for engineering teams today: gate staging and preview URLs, hide debug errors and rate-limit per token.",
         "Hardening production means little if an unguarded test copy exposes the same data."
       ],
-      "snip_path": "snips/08.jpg"
+      "snip_path": "snips/08.jpg",
+      "ig_layout": "frontpage"
     },
     {
       "num": "09",
@@ -215,7 +233,8 @@
         "When frontier-lab CEOs invite federal caps, the debate shifts from whether to regulate AI to who writes the rules.",
         "US oversight decisions will shape model release schedules everywhere else."
       ],
-      "snip_path": "snips/09.jpg"
+      "snip_path": "snips/09.jpg",
+      "ig_layout": "blueprint"
     },
     {
       "num": "10",
@@ -238,7 +257,9 @@
         "Users are no longer locked into a single assistant: comparing two or three tools per task is becoming the norm.",
         "In Brazil, ChatGPT's chatbot share dropped from 81.3% to 68.9%, showing the shift reaching Portuguese-speaking users too."
       ],
-      "snip_path": "snips/10.jpg"
+      "snip_path": "snips/10.jpg",
+      "ig_layout": "cartaz",
+      "ig_stat_pt": "+508%|TRÁFEGO DO CLAUDE"
     }
   ],
   "weather": {
