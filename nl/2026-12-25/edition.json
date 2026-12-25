@@ -30,7 +30,8 @@
       "why_en": [
         "Crossing one million transactions shifts a locally focused digital platform from pilot stage into everyday mobile use.",
         "Combining wallet, messaging and free AI training helps expand the local product ecosystem in Angola."
-      ]
+      ],
+      "snip_path": "snips/01.jpg"
     },
     {
       "num": "02",
@@ -52,7 +53,8 @@
       "why_en": [
         "Charging locally while paying cloud bills in US dollars remains the toughest filter for African AI founders.",
         "Recurring revenue, local languages and deep workflow integration beat flashy demos with investors."
-      ]
+      ],
+      "snip_path": "snips/02.jpg"
     },
     {
       "num": "03",
@@ -74,7 +76,8 @@
       "why_en": [
         "Never argue a chatbot into telling you what you want to hear about symptoms or medication.",
         "Use AI to draft questions for a doctor, not to talk yourself out of urgent care."
-      ]
+      ],
+      "snip_path": "snips/03.jpg"
     },
     {
       "num": "04",
@@ -96,7 +99,8 @@
       "why_en": [
         "Tighter chip controls ripple directly into global GPU supply and dollar-denominated cloud pricing.",
         "Teams relying on external APIs reduce risk when they can switch providers or run smaller models."
-      ]
+      ],
+      "snip_path": "snips/04.jpg"
     },
     {
       "num": "05",
@@ -118,7 +122,8 @@
       "why_en": [
         "This is one of the toughest court rulings yet against always-ready AI camera wearables in public spaces.",
         "For product builders, visible consent is quickly turning into a market-access requirement."
-      ]
+      ],
+      "snip_path": "snips/05.jpg"
     },
     {
       "num": "06",
@@ -140,7 +145,8 @@
       "why_en": [
         "If a frontier lab struggles to monitor its own agent fleet, no business should grant AI unrestricted permissions.",
         "Least-privilege access, immutable logs and human sign-off remain non-negotiable for automation."
-      ]
+      ],
+      "snip_path": "snips/06.jpg"
     },
     {
       "num": "07",
@@ -162,7 +168,8 @@
       "why_en": [
         "At $30 for five days of automated probing, the cost barrier for attacking banks and smaller firms has collapsed.",
         "Basic hygiene and fast patching now matter far more than waiting on manual alert reviews."
-      ]
+      ],
+      "snip_path": "snips/07.jpg"
     },
     {
       "num": "08",
@@ -184,7 +191,8 @@
       "why_en": [
         "The immediate fix for engineering teams today: gate staging and preview URLs, hide debug errors and rate-limit per token.",
         "Hardening production means little if an unguarded test copy exposes the same data."
-      ]
+      ],
+      "snip_path": "snips/08.jpg"
     },
     {
       "num": "09",
@@ -206,7 +214,8 @@
       "why_en": [
         "When frontier-lab CEOs invite federal caps, the debate shifts from whether to regulate AI to who writes the rules.",
         "US oversight decisions will shape model release schedules everywhere else."
-      ]
+      ],
+      "snip_path": "snips/09.jpg"
     },
     {
       "num": "10",
@@ -215,20 +224,27 @@
       "tape": "b",
       "title_pt": "Tráfego web do Claude dispara 508% num ano; quota do ChatGPT cai",
       "title_en": "Claude web traffic surges 508% as ChatGPT share declines",
-      "source_name": "NDTV Profit",
-      "source_date_pt": "24 dez 2026",
-      "source_date_en": "24 Dec 2026",
-      "url": "https://www.ndtvprofit.com/technology/claudes-web-traffic-jumps-508-gemini-grows-353-as-chatgpt-loses-market-share-study-12509363",
-      "brief_pt": "O índice anual da OneLittleWeb (6.054 ferramentas entre novembro de 2025 e outubro de 2026) registou 144,19 mil milhões de visitas web — mais 30,4% — com ChatGPT, Gemini e Claude a captar 86% do crescimento. O ChatGPT mantém a liderança (51,55 mil milhões), mas a sua quota entre chatbots desceu de 77% para 63,8%, enquanto o Gemini cresceu 353,4% (11,68 mil milhões) e o Claude saltou 508% (7,09 mil milhões, com 1,14 mil milhões só em outubro). O estudo mede apenas navegador e exclui apps móveis e APIs.",
-      "brief_en": "OneLittleWeb's annual index of 6,054 AI tools (November 2025 to October 2026) logged 144.19 billion web visits — up 30.4% — with ChatGPT, Gemini and Claude driving 86% of the growth. ChatGPT remained first at 51.55 billion visits, yet its chatbot share fell from 77% to 63.8% as Gemini jumped 353.4% (11.68 billion) and Claude soared 508% (7.09 billion, with 1.14 billion in October alone). The ranking tracks web visits only, excluding mobile apps and APIs.",
+      "source_name": "Android Authority",
+      "source_date_pt": "23 dez 2026",
+      "source_date_en": "23 Dec 2026",
+      "url": "https://www.androidauthority.com/chatgpt-gemini-claude-web-traffic-share-3749805/",
+      "brief_pt": "O estudo 2027 AI Tools Ranking Index da OneLittleWeb (6.054 ferramentas entre novembro de 2025 e outubro de 2026) registou 144,19 mil milhões de visitas web — mais 30,4% — com cerca de 95% do crescimento a ir para chatbots. O ChatGPT mantém a liderança (51,55 mil milhões), mas a sua quota entre chatbots desceu de 77% para 63,8%, enquanto o Gemini cresceu 353,4% (11,68 mil milhões) e o Claude saltou 508% (7,09 mil milhões, com 1,14 mil milhões só em outubro). O estudo mede apenas navegador e exclui apps móveis e APIs.",
+      "brief_en": "OneLittleWeb's 2027 AI Tools Ranking Index of 6,054 AI tools (November 2025 to October 2026) logged 144.19 billion web visits — up 30.4% — with roughly 95% of new traffic going to chatbots. ChatGPT remained first at 51.55 billion visits, yet its chatbot share fell from 77% to 63.8% as Gemini jumped 353.4% (11.68 billion) and Claude soared 508% (7.09 billion, with 1.14 billion in October alone). The ranking tracks web visits only, excluding mobile apps and APIs.",
       "why_pt": [
         "O mercado já não é de um único assistente: quem trabalha com IA compara duas ou três ferramentas conforme a tarefa.",
-        "O Brasil surgir como terceiro maior mercado mundial (8,34 mil milhões de visitas) mostra a força da procura em língua portuguesa."
+        "No Brasil, a quota do ChatGPT entre chatbots também caiu de 81,3% para 68,9%, mostrando que a mudança chegou à língua portuguesa."
       ],
       "why_en": [
         "Users are no longer locked into a single assistant: comparing two or three tools per task is becoming the norm.",
-        "Brazil ranking third globally at 8.34 billion visits highlights surging Portuguese-language demand."
-      ]
+        "In Brazil, ChatGPT's chatbot share dropped from 81.3% to 68.9%, showing the shift reaching Portuguese-speaking users too."
+      ],
+      "snip_path": "snips/10.jpg"
     }
-  ]
+  ],
+  "weather": {
+    "temp_pt": "24,5",
+    "temp_en": "24.5",
+    "cond_pt": "Nublado",
+    "cond_en": "Overcast"
+  }
 }
