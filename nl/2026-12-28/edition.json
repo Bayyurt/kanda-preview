@@ -36,7 +36,8 @@
       "ig_stat_pt": [
         "-66%|VERBA 2027",
         "39,5/100|ÍNDICE GCI 2024"
-      ]
+      ],
+      "snip_path": "snips/01.jpg"
     },
     {
       "num": "02",
@@ -60,7 +61,8 @@
         "The real test in 2027 is how much reaches rural towers and how affordably local builders can access shared compute."
       ],
       "ig_layout": "cartaz",
-      "ig_stat_pt": "$300M|IA E 4G RURAL"
+      "ig_stat_pt": "$300M|IA E 4G RURAL",
+      "snip_path": "snips/02.jpg"
     },
     {
       "num": "03",
@@ -83,7 +85,8 @@
         "Beijing is moving from scattered rules toward a foundational statute that will shape AI products exported globally.",
         "Teams using Chinese models or enterprise software should watch how tiered compliance affects pricing and access."
       ],
-      "ig_layout": "blueprint"
+      "ig_layout": "blueprint",
+      "snip_path": "snips/03.jpg"
     },
     {
       "num": "04",
@@ -106,7 +109,8 @@
         "Following Anthropic and OpenAI, Google now draws the same line: major labs agree AI accelerates risk against widely deployed encryption.",
         "Teams running payment or critical systems should inventory legacy cryptographic dependencies ahead of post-quantum migration."
       ],
-      "ig_layout": "frontpage"
+      "ig_layout": "frontpage",
+      "snip_path": "snips/04.jpg"
     },
     {
       "num": "05",
@@ -130,7 +134,8 @@
         "Automated transfer links need dual approval and strict daily caps before they go live."
       ],
       "ig_layout": "cartaz",
-      "ig_stat_pt": "50+|EMPRESAS ALVO"
+      "ig_stat_pt": "50+|EMPRESAS ALVO",
+      "snip_path": "snips/05.jpg"
     },
     {
       "num": "06",
@@ -157,7 +162,8 @@
       "ig_stat_pt": [
         "1.021|COMMITS",
         "5 SEMANAS|PROTÓTIPO"
-      ]
+      ],
+      "snip_path": "snips/06.jpg"
     },
     {
       "num": "07",
@@ -180,7 +186,8 @@
         "Pairing AI with trained human counselors on messaging apps is very different from leaving a chatbot unsupervised in a crisis.",
         "In sensitive public services, automation speeds up triage while humans stay responsible for care."
       ],
-      "ig_layout": "blueprint"
+      "ig_layout": "blueprint",
+      "snip_path": "snips/07.jpg"
     },
     {
       "num": "08",
@@ -203,7 +210,8 @@
         "Faster code output stops being an edge when reviews and security controls fall behind.",
         "Firms relying on outside vendors need tighter patch SLAs and clear ownership when vulnerabilities surface."
       ],
-      "ig_layout": "frontpage"
+      "ig_layout": "frontpage",
+      "snip_path": "snips/08.jpg"
     },
     {
       "num": "09",
@@ -227,7 +235,8 @@
         "For anyone paying API bills in dollars, leaner agent instructions can slice costs by more than half."
       ],
       "ig_layout": "cartaz",
-      "ig_stat_pt": "-69%|CUSTO EM TOKENS"
+      "ig_stat_pt": "-69%|CUSTO EM TOKENS",
+      "snip_path": "snips/09.jpg"
     },
     {
       "num": "10",
@@ -254,7 +263,14 @@
       "ig_stat_pt": [
         "60%|DESCONFORTÁVEIS",
         "33%|CONFORTÁVEIS"
-      ]
+      ],
+      "snip_path": "snips/10.jpg"
     }
-  ]
+  ],
+  "weather": {
+    "temp_pt": "27,2",
+    "temp_en": "27.2",
+    "cond_pt": "Nublado",
+    "cond_en": "Overcast"
+  }
 }
