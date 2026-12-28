@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang="pt-AO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Kanda IA · Opções de Capa (Edição e Data) · Ed. 38</title>
+<style>
+:root{
+  --paper:#f4eedf;
+  --paper2:#fffaf0;
+  --navy:#12204a;
+  --navy2:#33406a;
+  --blue:#0078bf;
+  --yel:#ffe800;
+  --pink:#ff48b0;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  background:var(--paper);
+  color:var(--navy);
+  font-family:var(--sans);
+  line-height:1.45;
+  padding:22px 14px 48px;
+}
+.wrap{max-width:1080px;margin:0 auto}
+header{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  align-items:center;
+  gap:14px;
+  padding-bottom:16px;
+  margin-bottom:24px;
+  border-bottom:4px solid var(--navy);
+}
+h1{
+  font-size:clamp(22px,3.8vw,34px);
+  line-height:1.08;
+  letter-spacing:-0.01em;
+  text-transform:uppercase;
+}
+.subtitle{
+  font:600 13px/1.35 var(--mono);
+  color:var(--navy2);
+  margin-top:4px;
+}
+h2{
+  font-size:clamp(18px,2.5vw,23px);
+  text-transform:uppercase;
+  letter-spacing:.01em;
+  margin-bottom:8px;
+}
+.sec-note{
+  font:600 13px/1.4 var(--mono);
+  color:var(--navy2);
+  margin-bottom:14px;
+}
+.toggle-bar{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  background:var(--yel);
+  color:var(--navy);
+  border:3px solid var(--navy);
+  box-shadow:5px 5px 0 var(--pink);
+  padding:10px 14px;
+  font:700 13px/1.25 var(--mono);
+  cursor:pointer;
+  user-select:none;
+  max-width:100%;
+}
+.toggle-bar input{
+  width:18px;
+  height:18px;
+  cursor:pointer;
+  accent-color:var(--navy);
+  flex:none;
+}
+.sim-section{
+  background:#0a0a0a;
+  color:#f5f5f5;
+  border:3px solid var(--navy);
+  box-shadow:7px 7px 0 var(--pink);
+  padding:18px;
+  margin-bottom:34px;
+}
+.sim-head{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  align-items:center;
+  gap:12px;
+  margin-bottom:14px;
+  padding-bottom:12px;
+  border-bottom:1px solid #262626;
+}
+.sim-head h2{color:#fff;margin:0;font-size:18px}
+.sim-head .sim-sub{font:500 12px/1.35 var(--mono);color:#a3a3a3;margin-top:3px}
+.mode-switch{
+  display:inline-flex;
+  border:2px solid #3a3a3a;
+  background:#171717;
+  padding:3px;
+  gap:3px;
+}
+.mode-btn{
+  border:0;
+  background:transparent;
+  color:#d4d4d4;
+  font:700 12px/1 var(--mono);
+  padding:8px 12px;
+  cursor:pointer;
+  text-transform:uppercase;
+}
+.mode-btn[aria-pressed="true"]{
+  background:var(--yel);
+  color:var(--navy);
+}
+.ig-wrap{
+  margin:0 auto;
+  background:#000;
+  padding:10px;
+  border:1px solid #262626;
+  max-width:650px;
+  transition:max-width .18s ease;
+}
+.ig-wrap.mobile{max-width:386px}
+.ig-profile-bar{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  padding:4px 2px 10px;
+  font:700 13px/1 var(--sans);
+  color:#fff;
+  border-bottom:1px solid #222;
+  margin-bottom:8px;
+}
+.ig-profile-bar span.muted{font-weight:500;color:#8e8e8e;font-size:12px}
+.ig-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:4px;
+}
+.ig-cell{
+  position:relative;
+  aspect-ratio:3/4;
+  overflow:hidden;
+  background:#1a1a1a;
+  display:block;
+}
+.ig-cell img{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center center;
+}
+.ig-carousel-ico{
+  position:absolute;
+  top:6%;
+  right:6%;
+  width:12%;
+  max-width:22px;
+  min-width:13px;
+  aspect-ratio:1/1;
+  pointer-events:none;
+}
+.ig-carousel-ico::before,
+.ig-carousel-ico::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  border-radius:3px;
+}
+.ig-carousel-ico::before{
+  transform:translate(18%,-18%);
+  background:rgba(255,255,255,.58);
+  border:1px solid rgba(0,0,0,.22);
+}
+.ig-carousel-ico::after{
+  background:#fff;
+  box-shadow:0 1px 4px rgba(0,0,0,.45);
+}
+.ig-lbl{
+  position:absolute;
+  left:0;
+  right:0;
+  bottom:0;
+  padding:4px 6px;
+  background:rgba(0,0,0,.78);
+  color:#fff;
+  font:700 10px/1.1 var(--mono);
+  letter-spacing:.04em;
+  text-transform:uppercase;
+  text-align:center;
+}
+.ig-cell.current .ig-lbl{color:#a3a3a3}
+.ig-cell.opt .ig-lbl{color:var(--yel)}
+.ig-cell.filler{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#404040;
+  font:700 10px/1.2 var(--mono);
+  text-transform:uppercase;
+  letter-spacing:.06em;
+  border:1px dashed #262626;
+}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:22px;
+}
+@media (max-width:740px){
+  .grid{grid-template-columns:1fr;gap:18px}
+}
+figure{
+  background:var(--paper2);
+  border:3px solid var(--navy);
+  box-shadow:6px 6px 0 var(--navy);
+  padding:12px;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  min-width:0;
+}
+.meta{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:8px;
+  flex-wrap:wrap;
+}
+.badge{
+  display:inline-block;
+  background:var(--navy);
+  color:var(--yel);
+  border:2px solid var(--navy);
+  box-shadow:3px 3px 0 var(--pink);
+  padding:5px 10px;
+  font:700 12px/1 var(--mono);
+  letter-spacing:.03em;
+}
+.tag{
+  font:700 11px/1 var(--mono);
+  color:var(--blue);
+  text-transform:uppercase;
+  letter-spacing:.06em;
+}
+figcaption{
+  font-size:14px;
+  color:var(--navy2);
+  font-weight:600;
+}
+.frame{
+  position:relative;
+  overflow:hidden;
+  background:var(--navy);
+  aspect-ratio:1080/1350;
+  border:2px solid var(--navy);
+}
+.frame img{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+.crop-line,
+.safe-zone,
+.ig-pill{
+  display:none;
+  position:absolute;
+  pointer-events:none;
+}
+body.show-guides .crop-line,
+body.show-guides .safe-zone,
+body.show-guides .ig-pill{
+  display:block;
+}
+.crop-line.left{
+  top:0;bottom:0;left:0;width:3.125%;
+  background:rgba(255,72,176,.26);
+  border-right:2px dashed rgba(255,72,176,.95);
+}
+.crop-line.right{
+  top:0;bottom:0;right:0;width:3.125%;
+  background:rgba(255,72,176,.26);
+  border-left:2px dashed rgba(255,72,176,.95);
+}
+.safe-zone{
+  top:0;right:0;width:20.4%;height:10.7%;
+  background:rgba(0,120,191,.22);
+  border-left:2px dashed rgba(255,232,0,.95);
+  border-bottom:2px dashed rgba(255,232,0,.95);
+}
+.ig-pill{
+  top:3.3%;right:3.3%;
+  padding:4px 9px;
+  border-radius:999px;
+  background:rgba(18,18,18,.82);
+  color:#fff;
+  font:700 11px/1 system-ui,sans-serif;
+  box-shadow:0 0 0 2px rgba(255,72,176,.75);
+}
+.back-row{
+  margin-top:28px;
+  padding-top:16px;
+  border-top:2px solid var(--navy);
+  display:flex;
+  flex-wrap:wrap;
+  gap:16px;
+  justify-content:space-between;
+  font:700 13px/1.3 var(--mono);
+}
+.back-row a{color:var(--blue);text-decoration:none}
+.back-row a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Kanda IA · Opções de Capa (Edição e Data)</h1>
+      <div class="subtitle">Edição 38 · seg 28 dez 2026 · Pré-visualização noindex</div>
+    </div>
+    <label class="toggle-bar">
+      <input type="checkbox" id="guideToggle">
+      <span>Mostrar corte 3:4 e zona segura (1/12 + badge)</span>
+    </label>
+  </header>
+
+  <section class="sim-section" aria-label="Simulador de perfil do Instagram">
+    <div class="sim-head">
+      <div>
+        <h2>Simulador da grelha do Instagram (3:4)</h2>
+        <div class="sim-sub">Compara a capa actual da Ed. 38 com as 4 novas opções, já com o corte 3:4 e ícone de carrossel.</div>
+      </div>
+      <div class="mode-switch" role="group" aria-label="Largura da grelha">
+        <button type="button" class="mode-btn" id="btnDesk" aria-pressed="true">Desktop (~200px)</button>
+        <button type="button" class="mode-btn" id="btnMob" aria-pressed="false">Telemóvel (~120px)</button>
+      </div>
+    </div>
+
+    <div class="ig-wrap" id="igWrap">
+      <div class="ig-profile-bar">
+        <span>@kandaia.ao</span>
+        <span class="muted">· grelha 3 colunas (3:4)</span>
+      </div>
+      <div class="ig-grid">
+        <div class="ig-cell current">
+          <img src="../2026-12-28/carousel/slide-01-cover.png" alt="Capa actual Ed. 38">
+          <span class="ig-carousel-ico" aria-hidden="true"></span>
+          <span class="ig-lbl">Actual</span>
+        </div>
+        <div class="ig-cell opt">
+          <img src="option-a-topo.png" alt="Opção A: Bloco Edição + Data no Topo">
+          <span class="ig-carousel-ico" aria-hidden="true"></span>
+          <span class="ig-lbl">Opção A · Topo</span>
+        </div>
+        <div class="ig-cell opt">
+          <img src="option-b-faixa.png" alt="Opção B: Faixa de Data e Edição">
+          <span class="ig-carousel-ico" aria-hidden="true"></span>
+          <span class="ig-lbl">Opção B · Faixa</span>
+        </div>
+        <div class="ig-cell opt">
+          <img src="option-c-carimbo.png" alt="Opção C: Carimbo de Edição na Capa">
+          <span class="ig-carousel-ico" aria-hidden="true"></span>
+          <span class="ig-lbl">Opção C · Carimbo</span>
+        </div>
+        <div class="ig-cell opt">
+          <img src="option-d-revista.png" alt="Opção D: Capa Revista">
+          <span class="ig-carousel-ico" aria-hidden="true"></span>
+          <span class="ig-lbl">Opção D · Revista</span>
+        </div>
+        <div class="ig-cell filler">Kanda IA<br>Ed. 38</div>
+      </div>
+    </div>
+  </section>
+
+  <h2>Pré-visualização completa (1080×1350)</h2>
+  <p class="sec-note">Todas respeitam o título aprovado, as margens laterais do corte 3:4 e a zona livre no canto superior direito.</p>
+
+  <div class="grid">
+    <figure>
+      <div class="meta">
+        <span class="badge">Opção A · Topo</span>
+        <span class="tag">3 fotos + lockup</span>
+      </div>
+      <div class="frame">
+        <img src="option-a-topo.png" alt="Opção A: Bloco Edição + Data no Topo">
+        <span class="crop-line left" aria-hidden="true"></span>
+        <span class="crop-line right" aria-hidden="true"></span>
+        <span class="safe-zone" aria-hidden="true"></span>
+        <span class="ig-pill" aria-hidden="true">1/12</span>
+      </div>
+      <figcaption>Bloco grande «28 DEZ» e «ED. 38» logo ao lado da marca no topo, mantendo as 3 fotos de notícia.</figcaption>
+    </figure>
+
+    <figure>
+      <div class="meta">
+        <span class="badge">Opção B · Faixa</span>
+        <span class="tag">Estilo jornal</span>
+      </div>
+      <div class="frame">
+        <img src="option-b-faixa.png" alt="Opção B: Faixa de Data e Edição">
+        <span class="crop-line left" aria-hidden="true"></span>
+        <span class="crop-line right" aria-hidden="true"></span>
+        <span class="safe-zone" aria-hidden="true"></span>
+        <span class="ig-pill" aria-hidden="true">1/12</span>
+      </div>
+      <figcaption>Faixa amarela de 92px com «28 DEZ / SEGUNDA 2026» à esquerda e bloco navy «ED. 38» à direita.</figcaption>
+    </figure>
+
+    <figure>
+      <div class="meta">
+        <span class="badge">Opção C · Carimbo</span>
+        <span class="tag">Banca Riso</span>
+      </div>
+      <div class="frame">
+        <img src="option-c-carimbo.png" alt="Opção C: Carimbo de Edição na Capa">
+        <span class="crop-line left" aria-hidden="true"></span>
+        <span class="crop-line right" aria-hidden="true"></span>
+        <span class="safe-zone" aria-hidden="true"></span>
+        <span class="ig-pill" aria-hidden="true">1/12</span>
+      </div>
+      <figcaption>Carimbo amarelo inclinado sobre o canto esquerdo da foto principal com «ED. 38», «28 DEZ» e «SEG · 2026».</figcaption>
+    </figure>
+
+    <figure>
+      <div class="meta">
+        <span class="badge">Opção D · Revista</span>
+        <span class="tag">Máxima leitura</span>
+      </div>
+      <div class="frame">
+        <img src="option-d-revista.png" alt="Opção D: Capa Revista">
+        <span class="crop-line left" aria-hidden="true"></span>
+        <span class="crop-line right" aria-hidden="true"></span>
+        <span class="safe-zone" aria-hidden="true"></span>
+        <span class="ig-pill" aria-hidden="true">1/12</span>
+      </div>
+      <figcaption>Faixa bipartida gigante (amarelo + rosa) e manchetes 02/03 maiores sem mini-fotos apertadas.</figcaption>
+    </figure>
+  </div>
+
+  <div class="back-row">
+    <a href="../2026-12-28/">← Ver pack IG completo da Ed. 38</a>
+    <a href="../../nl/2026-12-28/">Ver newsletter Ed. 38 (PT) →</a>
+  </div>
+</div>
+
+<script>
+const toggle = document.getElementById('guideToggle');
+toggle.addEventListener('change', () => {
+  document.body.classList.toggle('show-guides', toggle.checked);
+});
+const igWrap = document.getElementById('igWrap');
+const btnDesk = document.getElementById('btnDesk');
+const btnMob = document.getElementById('btnMob');
+btnDesk.addEventListener('click', () => {
+  igWrap.classList.remove('mobile');
+  btnDesk.setAttribute('aria-pressed', 'true');
+  btnMob.setAttribute('aria-pressed', 'false');
+});
+btnMob.addEventListener('click', () => {
+  igWrap.classList.add('mobile');
+  btnDesk.setAttribute('aria-pressed', 'false');
+  btnMob.setAttribute('aria-pressed', 'true');
+});
+</script>
+</body>
+</html>
