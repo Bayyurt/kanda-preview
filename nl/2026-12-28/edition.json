@@ -1,0 +1,260 @@
+{
+  "edition": 38,
+  "date": "2026-12-28",
+  "title_date": "28 Dec 2026",
+  "date_pt": "seg 28 dez 2026",
+  "date_en": "Mon 28 Dec 2026",
+  "window_pt": "24 – 28 dez 2026",
+  "window_en": "24 – 28 Dec 2026",
+  "tldr_pt": "Em Angola, a proposta do OGE 2027 corta em 66% a verba ligada ao Índice Global de Cibersegurança. No Gana, o centro nacional de IA e o 4G rural partilham 300 milhões de dólares. No mundo: a China debate a sua primeira lei dedicada à IA, a Google DeepMind trava ataques criptográficos no Gemini, ciberataques com IA atingem mais de 50 empresas de pagamentos chinesas, agentes da Microsoft reescreveram a Galeria do Windows 11, o Japão prepara piloto em saúde mental, a OKX alerta para dívida técnica, a NVIDIA abre o nano-code2video e 60% dos britânicos rejeitam óculos inteligentes.",
+  "tldr_en": "In Angola, the draft 2027 state budget cuts cybersecurity index funding by 66%. In Ghana, a national AI centre and rural 4G upgrades share a $300 million budget line. Worldwide: China begins reading its first dedicated AI law, Google DeepMind adds cryptanalysis curbs to Gemini, AI-assisted hacks hit over 50 Chinese payment firms, Microsoft agents rebuilt the Windows 11 Photos Gallery, Japan plans an AI suicide-prevention pilot, OKX warns on AI-coded risk, Nvidia open-sources nano-code2video, and 60% of Britons are uneasy around smart glasses.",
+  "ig_also_pt": "Galeria do Windows 11 feita por agentes, piloto de prevenção no Japão, alerta da OKX sobre código gerado por IA, cenas 3D em código aberto da NVIDIA e sondagem no Reino Unido sobre óculos inteligentes",
+  "ig_hook_pt": "Enquanto os ataques com IA entram nos sistemas de pagamento, Angola prevê cortar 66% da verba de cibersegurança no OGE 2027.",
+  "stories": [
+    {
+      "num": "01",
+      "region_pt": "Angola",
+      "region_en": "Angola",
+      "tape": "b",
+      "title_pt": "OGE 2027 corta em 66% a verba para cibersegurança em Angola",
+      "title_en": "Angola's draft 2027 budget cuts cybersecurity funding by 66%",
+      "source_name": "Portal de TI",
+      "source_date_pt": "24 dez 2026",
+      "source_date_en": "24 Dec 2026",
+      "url": "https://pti.ao/oge-verba-para-ciberseguranca-cai-66-em-2027-para-10-mil-milhoes-kz/",
+      "brief_pt": "A proposta do OGE 2027 reduz em 66% a verba para projectos ligados à posição de Angola no Índice Global de Cibersegurança (GCI), descendo de 32,3 mil milhões para 10,9 mil milhões de kwanzas — menos 21,4 mil milhões face a 2026. Em 2026 o montante já tinha recuado 54,1% em relação aos 70,5 mil milhões de 2025, embora 2027 continue 376,2% acima dos 2,3 mil milhões de 2024. No GCI 2024 da UIT, Angola ficou no nível 4 com 39,5 pontos em 100, e o pior pilar foi o técnico (1,78 em 20).",
+      "brief_en": "Angola's draft 2027 state budget cuts funding for projects tied to the Global Cybersecurity Index (GCI) by 66%, from 32.3 billion kwanzas to 10.9 billion — down 21.4 billion year on year. The allocation had already fallen 54.1% from 70.5 billion kwanzas in 2025, though 2027 remains 376.2% above 2024's 2.3 billion. In the ITU's 2024 GCI, Angola placed in Tier 4 with 39.5 out of 100, with technical measures scoring lowest at 1.78 out of 20.",
+      "why_pt": [
+        "Cortar investimento técnico quando ataques automatizados ficam mais baratos aumenta a pressão sobre bancos, empresas e serviços públicos.",
+        "Sem espera pelo orçamento do Estado, cada equipa pode rever hoje acessos, cópias de segurança e chaves expostas."
+      ],
+      "why_en": [
+        "Cutting technical funding while automated attacks grow cheaper puts extra strain on banks, businesses and public services.",
+        "Teams do not need to wait on state budgets to tighten access controls, backups and exposed credentials today."
+      ],
+      "ig_layout": "gazeta",
+      "ig_stat_pt": [
+        "-66%|VERBA 2027",
+        "39,5/100|ÍNDICE GCI 2024"
+      ]
+    },
+    {
+      "num": "02",
+      "region_pt": "África",
+      "region_en": "Africa",
+      "tape": "p",
+      "title_pt": "Gana junta centro nacional de IA e 4G rural em 300 milhões de dólares",
+      "title_en": "Ghana pairs national AI centre and rural 4G in $300M budget line",
+      "source_name": "DNE Africa",
+      "source_date_pt": "27 dez 2026",
+      "source_date_en": "27 Dec 2026",
+      "url": "https://africa.dailynewsegypt.com/ghana-ai-centre/",
+      "brief_pt": "O ministro das Finanças do Gana, Cassiel Ato Forson, reafirmou a 26 de dezembro que o Centro Nacional de IA e a passagem de redes rurais 2G para 4G partilham uma verba de 300 milhões de dólares para 2027 e 2028. O plano integra o programa New Economy, de 10 mil milhões de dólares em quatro anos, e prevê computação partilhada, laboratórios e formação com foco em agricultura, saúde, energia, mineração, logística e línguas ganesas. Apesar de a penetração de smartphones ter subido de 27,5% (2016) para 71,8% (junho de 2026), muitas zonas rurais ainda dependem de 2G e 3G; o governo ainda não detalhou a divisão do dinheiro nem o local do centro.",
+      "brief_en": "Ghana's Finance Minister Cassiel Ato Forson restated on 26 December that the National AI Centre and rural 2G-to-4G network upgrades share a $300 million allocation for 2027 and 2028. Part of the four-year, $10 billion New Economy programme, the hub promises shared computing, labs and training focused on agriculture, health, energy, mining, logistics and Ghanaian languages. Smartphone penetration rose from 27.5% in 2016 to 71.8% by June 2026, yet many rural areas remain on 2G and 3G; the funding split, site and opening date remain unspecified.",
+      "why_pt": [
+        "Ligar IA a rede móvel no mesmo orçamento reconhece o básico: sem 4G estável fora das capitais, quase ninguém consegue usar ferramentas digitais.",
+        "O teste real em 2027 será ver quanto dessa verba chega às torres rurais e quem consegue aceder à computação sem pagar cloud em dólares."
+      ],
+      "why_en": [
+        "Bundling AI infrastructure with rural 4G acknowledges a basic reality: without reliable mobile data outside capitals, digital tools stall.",
+        "The real test in 2027 is how much reaches rural towers and how affordably local builders can access shared compute."
+      ],
+      "ig_layout": "cartaz",
+      "ig_stat_pt": "$300M|IA E 4G RURAL"
+    },
+    {
+      "num": "03",
+      "region_pt": "Mundo",
+      "region_en": "World",
+      "tape": "y",
+      "title_pt": "China leva primeira lei dedicada à IA a debate parlamentar",
+      "title_en": "China submits first dedicated AI law for legislative reading",
+      "source_name": "Lianhe Zaobao",
+      "source_date_pt": "28 dez 2026",
+      "source_date_en": "28 Dec 2026",
+      "url": "https://www.zaobao.com.sg/en/news/china/chinas-draft-ai-law-goes-top-legislature-first-reading",
+      "brief_pt": "O Comité Permanente do Congresso Nacional Popular recebeu nesta segunda-feira a proposta da primeira lei abrangente de IA da China para primeira leitura. O texto tem 81 artigos distribuídos por seis capítulos que cobrem desenvolvimento, governação, ética, prevenção de riscos ao longo do ciclo de vida e cooperação internacional. Prevê regulação por níveis e categorias, regras especiais para sistemas críticos e responsabilidade legal para quem falhe obrigações de segurança ou cause danos graves.",
+      "brief_en": "China's National People's Congress Standing Committee received the country's first comprehensive draft AI law for its first reading on Monday. Spanning 81 articles across six chapters, the bill covers development, governance, ethics, lifecycle safety risk mitigation and international cooperation. It proposes tiered, category-based oversight, special provisions for critical AI systems and legal liability when safety failures cause serious harm.",
+      "why_pt": [
+        "Depois da União Europeia e do debate nos EUA, Pequim passa de regras soltas para uma lei central que vai moldar produtos exportados para todo o mundo.",
+        "Para empresas em Angola que integram software e modelos chineses, acompanhar essas regras ajuda a antecipar mudanças de preço e disponibilidade."
+      ],
+      "why_en": [
+        "Beijing is moving from scattered rules toward a foundational statute that will shape AI products exported globally.",
+        "Teams using Chinese models or enterprise software should watch how tiered compliance affects pricing and access."
+      ],
+      "ig_layout": "blueprint"
+    },
+    {
+      "num": "04",
+      "region_pt": "Mundo",
+      "region_en": "World",
+      "tape": "b",
+      "title_pt": "Google DeepMind bloqueia uso do Gemini para quebrar criptografia",
+      "title_en": "Google DeepMind adds cryptanalysis safeguards to Gemini",
+      "source_name": "Google DeepMind",
+      "source_date_pt": "27 dez 2026",
+      "source_date_en": "27 Dec 2026",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "brief_pt": "A Google DeepMind começou a activar travões dedicados nos modelos Gemini Carbon e Neon para impedir que sejam usados para quebrar criptografia muito difundida ou enfraquecer as suas bases matemáticas. A empresa vai também actualizar a política de uso proibido após o alerta de 2 de dezembro da NSA, CISA e ONCD sobre a migração para criptografia pós-quântica. Segundo a DeepMind, trabalho defensivo — como migrar código, fazer auditorias, ensinar criptografia ou verificar provas formais — continua permitido.",
+      "brief_en": "Google DeepMind has started rolling out dedicated safeguards on Gemini Carbon and Neon to prevent breaking widely used encryption schemes or weakening their mathematical foundations. It is also updating its Prohibited Use Policy following the 2 December advisory from the NSA, CISA and ONCD urging a faster shift to post-quantum cryptography. Defensive work — porting code, security reviews, education and formal proofs — remains open.",
+      "why_pt": [
+        "Depois da Anthropic e da OpenAI, a Google fecha a mesma porta: os três maiores laboratórios concordam que a IA já acelera riscos sobre a criptografia da internet.",
+        "Se geres sistemas críticos ou pagamentos, o passo mais seguro em 2027 é mapear que protocolos ainda usam algoritmos antigos."
+      ],
+      "why_en": [
+        "Following Anthropic and OpenAI, Google now draws the same line: major labs agree AI accelerates risk against widely deployed encryption.",
+        "Teams running payment or critical systems should inventory legacy cryptographic dependencies ahead of post-quantum migration."
+      ],
+      "ig_layout": "frontpage"
+    },
+    {
+      "num": "05",
+      "region_pt": "Mundo",
+      "region_en": "World",
+      "tape": "p",
+      "title_pt": "Ataques com IA atingem mais de 50 empresas de pagamentos na China",
+      "title_en": "AI-assisted attacks hit 50+ payment firms in China",
+      "source_name": "Anadolu Ajansı",
+      "source_date_pt": "27 dez 2026",
+      "source_date_en": "27 Dec 2026",
+      "url": "https://aa.com.tr/en/asia-pacific/ai-assisted-cyberattacks-target-chinas-financial-payment-systems-report/4172566",
+      "brief_pt": "Segundo o meio financeiro chinês Caixin, atacantes usaram ferramentas de IA para invadir contas de liquidação ligadas a ligações bancárias directas em mais de 50 instituições de pagamento de terceiros. Os invasores exploraram falhas em software de gestão ERP e automação de escritório — como Kingdee e Yonyou — e alteraram código para dar ordens de transferência não autorizadas. Pelo menos uma empresa terá perdido vários milhões de yuans, levando os reguladores a emitir alertas e a Kingdee a recomendar a suspensão temporária de pagamentos directos sem verificação extra.",
+      "brief_en": "Chinese financial outlet Caixin reports that hackers used AI tools to target settlement accounts tied to direct bank links at more than 50 third-party payment institutions. Attackers exploited enterprise resource planning and office software — including Kingdee and Yonyou — altering code to issue unauthorized transfer orders. At least one firm reportedly lost several million yuan, prompting regulator warnings and Kingdee's advice to pause direct payment connections until extra verification is added.",
+      "why_pt": [
+        "O elo fraco não foi apenas o banco, mas o software interno que fala directamente com a conta da empresa.",
+        "Qualquer transferência automática precisa de dupla aprovação e limites diários claros."
+      ],
+      "why_en": [
+        "The entry point was not only the bank itself, but corporate ERP software wired straight into payment rails.",
+        "Automated transfer links need dual approval and strict daily caps before they go live."
+      ],
+      "ig_layout": "cartaz",
+      "ig_stat_pt": "50+|EMPRESAS ALVO"
+    },
+    {
+      "num": "06",
+      "region_pt": "Mundo",
+      "region_en": "World",
+      "tape": "y",
+      "title_pt": "Agentes de IA reescreveram a Galeria de Fotos do Windows 11",
+      "title_en": "AI agents rebuilt most of Windows 11's Photos Gallery",
+      "source_name": "Windows Latest",
+      "source_date_pt": "27 dez 2026",
+      "source_date_en": "27 Dec 2026",
+      "url": "https://www.windowslatest.com/2026/12/27/microsoft-says-ai-coded-software-is-already-on-hundreds-of-millions-of-windows-11-pcs-by-default-and-ai-agents-now-help-build-onedrive-and-sharepoint/",
+      "brief_pt": "A Microsoft confirmou que agentes de IA escreveram a maior parte da interface da nova Galeria da aplicação Fotos no Windows 11, já distribuída por defeito em centenas de milhões de computadores. O protótipo somou 1.021 commits em cinco semanas; o trabalho começou com Claude Code e passou depois para GitHub Copilot com modelos da Anthropic e da OpenAI. Segundo a empresa, agentes também ajudam a construir OneDrive e SharePoint e propõem correcções de bugs, mas pessoas continuam a aprovar cada alteração.",
+      "brief_en": "Microsoft confirmed that AI agents wrote most of the front end for the new Gallery in Windows 11's Photos app, now shipped by default on hundreds of millions of PCs. The prototype logged 1,021 commits in five weeks, starting with Claude Code before moving to GitHub Copilot powered by Anthropic and OpenAI models. Agents also assist OneDrive and SharePoint engineering and draft bug fixes, though humans still sign off on every change.",
+      "why_pt": [
+        "Software escrito por agentes já deixou os testes de laboratório e entrou nos computadores de milhões de utilizadores comuns.",
+        "O valor das equipas técnicas muda para rever código, definir testes fiáveis e proteger a arquitectura."
+      ],
+      "why_en": [
+        "Agent-written code has moved out of demos and onto hundreds of millions of everyday desktops.",
+        "Engineering leverage shifts toward specs, reliable test suites and disciplined human review."
+      ],
+      "ig_layout": "gazeta",
+      "ig_stat_pt": [
+        "1.021|COMMITS",
+        "5 SEMANAS|PROTÓTIPO"
+      ]
+    },
+    {
+      "num": "07",
+      "region_pt": "Mundo",
+      "region_en": "World",
+      "tape": "b",
+      "title_pt": "Japão vai testar IA para prevenção do suicídio nas redes sociais",
+      "title_en": "Japan plans AI pilot for suicide prevention on social media",
+      "source_name": "Nippon.com",
+      "source_date_pt": "27 dez 2026",
+      "source_date_en": "27 Dec 2026",
+      "url": "https://www.nippon.com/en/articles/-/59593",
+      "brief_pt": "Face ao aumento de suicídios entre jovens e à escassez de conselheiros, o Ministério da Saúde do Japão prepara um piloto para o ano fiscal de 2027, que arranca em abril. O projecto vai financiar organizações privadas e sem fins lucrativos que prestam apoio através de plataformas como Line e Facebook, testando ferramentas de IA em conjunto com conselheiros humanos. A medida cumpre a lei revista de prevenção do suicídio aprovada em 2025, que incentiva o uso de tecnologias digitais.",
+      "brief_en": "Facing rising youth suicides and a shortage of counselors, Japan's health ministry plans a pilot in fiscal 2027 starting in April. Selected private and nonprofit organizations offering support on platforms such as Line and Facebook will receive multi-year funding to test AI alongside human counselors. The move follows Japan's revised suicide prevention law passed last year, which explicitly promotes digital technologies including AI.",
+      "why_pt": [
+        "Usar IA para triagem e apoio ao lado de humanos é bem diferente de deixar um chatbot aconselhar sozinho em crise.",
+        "A regra que vale em qualquer área sensível mantém-se: automação ajuda a chegar mais depressa, mas a decisão e a escuta final ficam com pessoas."
+      ],
+      "why_en": [
+        "Pairing AI with trained human counselors on messaging apps is very different from leaving a chatbot unsupervised in a crisis.",
+        "In sensitive public services, automation speeds up triage while humans stay responsible for care."
+      ],
+      "ig_layout": "blueprint"
+    },
+    {
+      "num": "08",
+      "region_pt": "Mundo",
+      "region_en": "World",
+      "tape": "p",
+      "title_pt": "CEO da OKX diz que IA faz 99% do código manual e avisa para riscos",
+      "title_en": "OKX CEO says AI handles 99% of manual coding, warns on debt",
+      "source_name": "crypto.news",
+      "source_date_pt": "27 dez 2026",
+      "source_date_en": "27 Dec 2026",
+      "url": "https://crypto.news/okx-star-xu-ai-replaces-manual-programming/",
+      "brief_pt": "Star Xu, fundador e CEO da plataforma de criptomoedas OKX, afirmou no X que a IA já substituiu 99% da programação manual na empresa e apontou 2027 como meta para operar como negócio nativo de IA. Ainda assim, avisou que acelerar o código sem reforçar testes, arquitectura e revisões aumenta o perigo: um programador fraco «plantava uma bomba-relógio por dia; agora, com IA, pode plantar cem». Xu alertou também que empresas muito dependentes de fornecedores externos vão ter dificuldade em tapar falhas à velocidade da IA.",
+      "brief_en": "OKX founder and CEO Star Xu posted on X that AI has replaced 99% of manual programming at the crypto exchange, targeting a full AI-native shift in 2027. Yet he warned that faster coding without stronger architecture, testing and reviews accelerates risk: a mediocre programmer who once planted 'one time bomb a day' can now 'plant a hundred'. He also flagged heavy outsourcing as a liability as AI speeds up flaw discovery.",
+      "why_pt": [
+        "Escrever código depressa deixou de ser vantagem competitiva se ninguém controla a segurança nem a qualidade do que entra em produção.",
+        "Quem subcontrata tecnologia precisa de exigir auditorias mais curtas e clareza sobre quem responde quando uma falha aparece."
+      ],
+      "why_en": [
+        "Faster code output stops being an edge when reviews and security controls fall behind.",
+        "Firms relying on outside vendors need tighter patch SLAs and clear ownership when vulnerabilities surface."
+      ],
+      "ig_layout": "frontpage"
+    },
+    {
+      "num": "09",
+      "region_pt": "Mundo",
+      "region_en": "World",
+      "tape": "y",
+      "title_pt": "NVIDIA abre nano-code2video para criar cenas 3D editáveis com agentes",
+      "title_en": "Nvidia open-sources nano-code2video for editable 3D scenes",
+      "source_name": "The Decoder",
+      "source_date_pt": "25 dez 2026",
+      "source_date_en": "25 Dec 2026",
+      "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+      "brief_pt": "Investigadores da NVIDIA publicaram em código aberto o nano-code2video, uma estrutura de agentes que gera cenas 3D editáveis no Blender escrevendo código, em vez de vídeo fechado. Numa demonstração de rali com o modelo GPT-6.3 Astra, 515 agentes trabalharam durante 33 horas e consumiram 6,28 mil milhões de tokens, num custo de 4.518,60 dólares. Para travar esse peso, a equipa lançou a nano-skill, que orienta agentes a escrever código enxuto logo à partida e corta 69% no custo em tokens, 53% na despesa real e 51% no tamanho do código.",
+      "brief_en": "Nvidia researchers open-sourced nano-code2video, an agent framework that writes Blender code to generate editable 3D scenes rather than baked video files. In a rally-car demo using GPT-6.3 Astra, 515 agents ran for 33 hours, burning 6.28 billion tokens at a cost of $4,518.60. To rein in overhead, the team released nano-skill, guiding agents to write lean code from line one and cutting token cost by 69%, actual spend by 53% and code size by 51%.",
+      "why_pt": [
+        "Gerar código em vez de vídeo fechado permite editar luz, física ou objectos sem pagar tudo de novo.",
+        "Para quem paga APIs em dólares, a lição imediata é a mesma: instruções mais limpas reduzem mais de metade da conta."
+      ],
+      "why_en": [
+        "Generating scene code instead of flat video lets studios tweak lighting, physics and objects without regenerating everything.",
+        "For anyone paying API bills in dollars, leaner agent instructions can slice costs by more than half."
+      ],
+      "ig_layout": "cartaz",
+      "ig_stat_pt": "-69%|CUSTO EM TOKENS"
+    },
+    {
+      "num": "10",
+      "region_pt": "Mundo",
+      "region_en": "World",
+      "tape": "b",
+      "title_pt": "Maioria dos britânicos rejeita óculos inteligentes com câmara e IA",
+      "title_en": "Most Britons uneasy over AI smart glasses, poll finds",
+      "source_name": "The Guardian",
+      "source_date_pt": "25 dez 2026",
+      "source_date_en": "25 Dec 2026",
+      "url": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
+      "brief_pt": "Uma sondagem da Ipsos para o The Guardian (2.164 adultos na Grã-Bretanha, realizada entre 4 e 8 de dezembro) mostra que 60% das pessoas se sentem desconfortáveis com óculos inteligentes equipados com câmara e IA. Apenas 33% se dizem confortáveis com o uso por vizinhos ou em lojas locais, e 66% consideram inaceitável que políticos os utilizem — depois de Westminster ter proibido estes aparelhos em dezembro. Os maiores receios são gravação sem consentimento e falta de regras claras; na Noruega, o parlamento vai debater em janeiro uma proibição temporária.",
+      "brief_en": "An Ipsos poll for The Guardian surveying 2,164 adults in Great Britain (4–8 December) finds 60% are uncomfortable around camera-equipped AI smart glasses. Just 33% are comfortable with neighbours or local shops wearing them, and 66% say it is unacceptable for politicians to do so — following Westminster's December ban on the devices. Respondents mainly worry about covert recording and weak rules; Norway's parliament will debate a temporary ban in January.",
+      "why_pt": [
+        "Hardware de IA que esconde a câmara esbarra num limite claro: a maioria das pessoas não aceita ser gravada sem aviso evidente.",
+        "Quando há resistência social forte, as proibições chegam mais depressa em parlamentos, escolas e espaços privados."
+      ],
+      "why_en": [
+        "Wearable AI that blends a camera into everyday frames hits a hard social boundary: people resist being recorded without clear consent.",
+        "When public pushback builds, bans tend to spread quickly through parliaments, schools and private venues."
+      ],
+      "ig_layout": "gazeta",
+      "ig_stat_pt": [
+        "60%|DESCONFORTÁVEIS",
+        "33%|CONFORTÁVEIS"
+      ]
+    }
+  ]
+}
