@@ -1,27 +1,33 @@
-Saiu uma linguagem de programação nova. Chama-se Blood.
+Saiu uma nova linguagem de programação: Blood.
 
-Veio da Anomaly, a equipa por trás do agente de código OpenCode.
-A primeira versão pública saiu a 22 de dezembro.
+Kit Langton, da Anomaly (a equipa por trás do OpenCode), construiu-a com agentes de código.
+A primeira versão pública saiu a 22 de dezembro de 2026. Código aberto, licença MIT, mais de 18 mil estrelas no GitHub em poucos dias.
 
-Aproveitámos para explicar o básico:
-• o que é uma linguagem de programação
-• para que servem Python, JavaScript, C e Rust
-• porque é que ainda se inventam linguagens novas
-• o que o Blood faz de diferente
+O problema que quer resolver é direto:
+os agentes escrevem código muito depressa, mas depois ficam à espera do build e dos testes.
+Kit começou o primeiro compilador em Rust, sentiu esses ciclos lentos e reescreveu o compilador no próprio Blood.
 
-A IA já escreve muito código.
-E o Blood já conta com agentes de código: o site dá um prompt para colar num agente.
+A resposta da linguagem:
+• blood check só volta a verificar o que mudou
+• blood test salta os testes que não foram afetados
+• nas 3,6 milhões de linhas do projeto, verificar uma alteração de uma linha levou cerca de 0,2 segundos
+• needs e fails declaram serviços e erros, para os testes trocarem serviços falsos sem estado instável
+• já traz skill oficial para agentes e prompt de instalação na página inicial
 
-Atenção: o Blood ainda está em pré-alpha.
-Serve para experimentar, não para produtos a sério.
+Já há projetos reais feitos com o Blood:
+• Bloodshot, um estúdio de filme 3D escrito em Blood
+• BLOOM, de Ryan Vogel: o episódio 1 do Doom num motor WebAssembly de 34 KB
+• Last Drop, de Rohit (KRNL Studio): um jogo 3D no browser que o estúdio diz caber em cerca de 30 KB
 
-Não precisas de aprender Blood.
-Mas perceber o básico ajuda-te a trabalhar melhor com IA.
+Atenção: ainda está em pré-alpha (v0.0.25).
+Vai mudar antes da 1.0, o verificador de memória tem falhas conhecidas e a criptografia e o TLS não foram auditados.
+Serve para experimentar, não para produção.
 
-Qual é a linguagem de programação de que já ouviste falar? Diz nos comentários.
+As linguagens começam a ser pensadas para a IA escrever código, não só para humanos.
+O Blood é um sinal claro disso.
 
 Segue a Kanda IA para aprenderes a dominar a IA na tua vida pessoal e profissional.
 
-Fontes: https://blood-lang.org · https://github.com/anomalyco/blood
+Fontes: https://blood-lang.org · https://github.com/anomalyco/blood · https://github.com/anomalyco/bloodshot
 
-#KandaIA #IAemAngola #IAparaTodos #Programação #Blood
+#KandaIA #IAemAngola #AgenticCoding #Programação #Blood
