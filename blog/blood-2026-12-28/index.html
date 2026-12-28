@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nova linguagem de programação: Blood — pensada para agentic coding · Kanda IA</title>
+<meta name="description" content="Kit Langton (Anomaly / OpenCode) lançou o Blood a 22 de dezembro de 2026: uma linguagem de código aberto construída para agentes de IA escreverem, verificarem e testarem código em ciclos rápidos.">
+<meta name="theme-color" content="#0078bf">
+<!-- PREVIEW ONLY: trocar para index,follow ao publicar em kandaia.ao -->
+<meta name="robots" content="noindex,nofollow">
+<link rel="canonical" href="https://kandaia.ao/blog/blood/">
+<link rel="icon" href="https://kandaia.ao/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Kanda IA">
+<meta property="og:locale" content="pt_AO">
+<meta property="og:url" content="https://kandaia.ao/blog/blood/">
+<meta property="og:title" content="Nova linguagem de programação: Blood — pensada para agentic coding · Kanda IA">
+<meta property="og:description" content="Kit Langton (Anomaly / OpenCode) lançou o Blood: verificação incremental em ~0,2s, efeitos explícitos com needs/fails e projetos reais já feitos pela comunidade.">
+<meta property="og:image" content="https://bayyurt.github.io/kanda-preview/blog/blood-2026-12-28/img/og-blood.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Nova linguagem de programação: Blood — pensada para agentic coding · Kanda IA">
+<meta name="twitter:description" content="Uma linguagem de código aberto desenhada para agentes de IA escreverem e testarem código depressa.">
+<meta name="twitter:image" content="https://bayyurt.github.io/kanda-preview/blog/blood-2026-12-28/img/og-blood.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Nova linguagem de programação: Blood — pensada para agentic coding","description":"Kit Langton (Anomaly / OpenCode) lançou o Blood a 22 de dezembro de 2026: uma linguagem de código aberto construída para agentes de IA escreverem, verificarem e testarem código em ciclos rápidos.","inLanguage":"pt-AO","datePublished":"2026-12-28","dateModified":"2026-12-28","mainEntityOfPage":{"@type":"WebPage","@id":"https://kandaia.ao/blog/blood/"},"url":"https://kandaia.ao/blog/blood/","image":["https://kandaia.ao/blog/blood/img/og-blood.png"],"author":{"@type":"Organization","name":"Kanda IA","url":"https://kandaia.ao/"},"publisher":{"@type":"Organization","name":"Kanda IA","url":"https://kandaia.ao/","logo":{"@type":"ImageObject","url":"https://kandaia.ao/assets/og-riso.png"}}}</script>
+<link rel="stylesheet" href="site.css">
+<style>
+:root{
+  --blood:#dc1f3a;
+  --blood-dark:#a51228;
+  --blood-soft:rgba(220,31,58,.09);
+  --blood-line:rgba(220,31,58,.32);
+  --ink-dark:#0b0b0e;
+  --ink-panel:#131318;
+  --ink-line:#2b2b34;
+}
+.article-wrap{max-width:820px;margin:0 auto;padding:0 20px;position:relative;z-index:2}
+.article-hero{padding:34px 0 28px;border-bottom:2px solid var(--line)}
+.subnav{display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:16px}
+.subnav a{text-decoration:none;color:var(--cy)}
+.subnav a:hover{color:var(--mg)}
+.kicker-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:16px}
+.chip-blood{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;padding:6px 12px;background:var(--blood);color:#fff;box-shadow:4px 4px 0 var(--text)}
+.chip-date{font-family:var(--mono);font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;padding:6px 11px;border:1px solid var(--line);color:var(--muted);background:rgba(255,255,255,.45)}
+.article-title{font-size:clamp(2rem,4.6vw,3.1rem);line-height:1.06;letter-spacing:-.025em;font-weight:800;color:var(--text);margin:0 0 16px}
+.article-title .accent{color:var(--blood)}
+.article-lead{font-size:clamp(1.08rem,2vw,1.25rem);line-height:1.55;color:var(--muted);margin:0 0 22px;max-width:68ch}
+.fact-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:20px}
+.fact-box{background:rgba(255,255,255,.55);border:1px solid var(--line);border-top:4px solid var(--blood);padding:12px 14px}
+.fact-box strong{display:block;font-family:var(--mono);font-size:1.05rem;font-weight:800;color:var(--text);line-height:1.2}
+.fact-box span{display:block;font-size:.82rem;color:var(--muted);margin-top:4px;line-height:1.3}
+.article-body{padding:34px 0 56px}
+.article-body h2{font-size:clamp(1.4rem,2.8vw,1.85rem);line-height:1.18;letter-spacing:-.02em;font-weight:800;color:var(--text);margin:40px 0 14px;padding-bottom:8px;border-bottom:2px solid var(--line);display:flex;align-items:center;gap:10px}
+.article-body h2::before{content:"";width:10px;height:10px;background:var(--blood);flex:none;display:inline-block}
+.article-body h2:first-of-type{margin-top:26px}
+.article-body p{font-size:1.05rem;line-height:1.7;color:var(--text);margin:0 0 16px}
+.article-body ul{margin:0 0 20px;padding-left:0;list-style:none;display:grid;gap:10px}
+.article-body li{position:relative;padding-left:22px;font-size:1.03rem;line-height:1.62;color:var(--text)}
+.article-body li::before{content:"▸";position:absolute;left:0;top:0;color:var(--blood);font-weight:800}
+.article-body code{font-family:var(--mono);font-size:.9em;background:rgba(11,42,102,.08);border:1px solid rgba(11,42,102,.18);padding:2px 6px;color:var(--blood-dark);font-weight:700}
+.term-fig{margin:26px 0;background:var(--ink-dark);border:2px solid var(--text);box-shadow:8px 8px 0 var(--blood);overflow:hidden}
+.term-fig-bar{display:flex;align-items:center;gap:8px;padding:10px 14px;background:var(--ink-panel);border-bottom:1px solid var(--ink-line);font-family:var(--mono);font-size:.72rem;letter-spacing:.07em;text-transform:uppercase;color:#d6d1c7}
+.term-fig-bar i{width:9px;height:9px;border-radius:50%;background:var(--blood);display:inline-block}
+.term-fig-bar i+i{background:#3c3c47}
+.term-fig-bar .r{margin-left:auto;color:#8e8980}
+.term-fig img{display:block;width:100%;height:auto;background:var(--ink-dark)}
+.term-fig figcaption{padding:11px 14px;font-size:.86rem;line-height:1.45;color:#cfc9be;background:#101015;border-top:1px solid var(--ink-line)}
+.stat-callout{margin:24px 0;background:var(--ink-dark);color:#f4eedf;border:2px solid var(--text);border-left:8px solid var(--blood);padding:20px 22px;display:flex;align-items:center;gap:20px;box-shadow:6px 6px 0 rgba(0,91,147,.25)}
+.stat-callout .num{font-family:var(--mono);font-size:clamp(2rem,4vw,2.7rem);font-weight:800;color:#ffe800;line-height:1;flex:none}
+.stat-callout p{margin:0;color:#f4eedf;font-size:1rem;line-height:1.5}
+.stat-callout strong{color:#ffe800}
+.feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:20px 0 24px}
+.feature-card{background:rgba(255,255,255,.55);border:1px solid var(--line);border-left:5px solid var(--cy);padding:16px 18px}
+.feature-card h3{margin:0 0 8px;font-size:1rem;font-family:var(--mono);color:var(--text);text-transform:uppercase;letter-spacing:.04em}
+.feature-card p{margin:0;font-size:.95rem;line-height:1.55;color:var(--muted)}
+.builds-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:22px 0 28px}
+.build-card{background:var(--ink-dark);color:#f4eedf;border:2px solid var(--text);box-shadow:6px 6px 0 var(--blood);display:flex;flex-direction:column;overflow:hidden}
+.build-card .thumb{aspect-ratio:16/10;overflow:hidden;background:#070709;border-bottom:1px solid var(--ink-line)}
+.build-card .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.build-card .bc-body{padding:14px 16px 16px;display:flex;flex-direction:column;flex:1}
+.build-card .bc-tag{font-family:var(--mono);font-size:.68rem;text-transform:uppercase;letter-spacing:.08em;color:#ffe800;margin-bottom:6px}
+.build-card h3{margin:0 0 6px;font-size:1.1rem;font-weight:800;color:#fff}
+.build-card p{margin:0 0 12px;font-size:.9rem;line-height:1.48;color:#d6d1c7;flex:1}
+.build-card a{font-family:var(--mono);font-size:.74rem;text-transform:uppercase;letter-spacing:.06em;color:#ff6b7d;text-decoration:none;font-weight:700}
+.build-card a:hover{text-decoration:underline;color:#ffe800}
+.warn-box{margin:28px 0;background:var(--blood-soft);border:2px solid var(--blood);padding:20px 22px;box-shadow:6px 6px 0 rgba(220,31,58,.18)}
+.warn-box .warn-head{font-family:var(--mono);font-size:.78rem;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:var(--blood-dark);margin:0 0 10px}
+.warn-box p{margin:0 0 10px;font-size:.98rem;line-height:1.6}
+.warn-box p:last-child{margin-bottom:0}
+.sources-box{margin:34px 0 0;padding:20px 22px;background:rgba(255,255,255,.5);border:1px solid var(--line)}
+.sources-box h3{margin:0 0 12px;font-family:var(--mono);font-size:.82rem;text-transform:uppercase;letter-spacing:.09em;color:var(--cy)}
+.sources-list{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}
+.sources-list li{padding:0;margin:0}
+.sources-list li::before{display:none}
+.sources-list a{display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:.78rem;padding:7px 11px;border:1px solid var(--line);background:var(--bg);text-decoration:none;color:var(--text);transition:border-color .15s,background .15s}
+.sources-list a:hover{border-color:var(--blood);background:rgba(220,31,58,.08)}
+.cta-nl{margin:40px 0 0;padding:26px 24px;border:2px solid var(--text);background:linear-gradient(135deg,rgba(0,91,147,.07),rgba(214,30,130,.07));box-shadow:8px 8px 0 var(--cy)}
+.cta-nl .kicker{font-family:var(--mono);font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--mg);margin-bottom:8px}
+.cta-nl h3{margin:0 0 8px;font-size:1.35rem;line-height:1.2;color:var(--text)}
+.cta-nl p{margin:0 0 18px;font-size:.98rem;color:var(--muted)}
+.cta-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+@media (max-width:760px){
+  .fact-strip{grid-template-columns:repeat(2,1fr)}
+  .feature-grid{grid-template-columns:1fr}
+  .builds-grid{grid-template-columns:1fr}
+  .stat-callout{flex-direction:column;align-items:flex-start;gap:10px}
+  .article-hero{padding:24px 0 22px}
+  .term-fig{box-shadow:5px 5px 0 var(--blood)}
+  .cta-nl{padding:20px 18px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+<div class="scanlines" aria-hidden="true"></div>
+<div class="vignette" aria-hidden="true"></div>
+
+<header class="top">
+  <div class="wrap">
+    <div class="bar">
+      <a class="logo" href="https://kandaia.ao/" aria-label="Kanda IA"><span>Kanda <b>IA</b></span></a>
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="https://kandaia.ao/aprender/">Aprender</a>
+        <a href="https://kandaia.ao/experimentar/">Experimentar</a>
+        <a href="https://kandaia.ao/comunidade/">Comunidade</a>
+        <a href="https://kandaia.ao/newsletter/">Newsletter</a>
+        <a href="#conteudo" aria-current="page">Blog</a>
+      </nav>
+      <span class="term">kandaia.ao/blog/blood</span>
+    </div>
+  </div>
+</header>
+
+<main id="conteudo">
+  <div class="article-hero">
+    <div class="article-wrap">
+      <div class="subnav">
+        <a href="https://kandaia.ao/">Início</a>
+        <span aria-hidden="true">/</span>
+        <span>Blog</span>
+        <span aria-hidden="true">/</span>
+        <span>Blood</span>
+      </div>
+      <div class="kicker-row">
+        <span class="chip-blood">Notícia · Programação &amp; IA</span>
+        <span class="chip-date">28 dez 2026 · 4 min de leitura</span>
+      </div>
+      <h1 class="article-title">Nova linguagem de programação: <span class="accent">Blood</span> — pensada para agentic coding</h1>
+      <p class="article-lead">Kit Langton, da Anomaly, lançou uma linguagem de código aberto construída com agentes de código para atacar o maior travão do desenvolvimento assistido por IA: esperar pelo build e pelos testes.</p>
+      <div class="fact-strip">
+        <div class="fact-box"><strong>22 dez 2026</strong><span>Primeira versão pública</span></div>
+        <div class="fact-box"><strong>+18,7 mil</strong><span>Estrelas no GitHub</span></div>
+        <div class="fact-box"><strong>MIT</strong><span>Código aberto</span></div>
+        <div class="fact-box"><strong>v0.0.25</strong><span>Pré-alpha atual</span></div>
+      </div>
+    </div>
+  </div>
+
+  <article class="article-body">
+    <div class="article-wrap">
+      <figure class="term-fig">
+        <div class="term-fig-bar"><i></i><i></i><i></i>blood-lang.org · página inicial<span class="r">anomalyco/blood</span></div>
+        <img src="img/blood-hero.webp" alt="Página inicial da linguagem Blood em blood-lang.org">
+        <figcaption>A página oficial do Blood apresenta a linguagem com foco direto em velocidade de compilação, segurança de memória e suporte imediato para agentes de código.</figcaption>
+      </figure>
+
+      <h2>O que saiu e quem fez</h2>
+      <p><strong>Blood</strong> é uma nova linguagem de programação criada por <strong>Kit Langton</strong>, da <strong>Anomaly</strong> — a equipa por trás do OpenCode. A primeira versão pública saiu a <strong>22 de dezembro de 2026</strong>, em código aberto com licença <strong>MIT</strong>.</p>
+      <p>Em poucos dias, o repositório <code>anomalyco/blood</code> ultrapassou as <strong>18,7 mil estrelas no GitHub</strong>. Um detalhe que chamou atenção logo no anúncio: o próprio Blood foi construído com a ajuda de agentes de código.</p>
+
+      <h2>O problema que o Blood quer resolver</h2>
+      <p>Quem programa com agentes de IA conhece o estrangulamento. O agente escreve código muito depressa, altera vários ficheiros em segundos — e depois fica parado à espera que o compilador termine o build e corra a suite de testes.</p>
+      <p>Kit Langton sentiu isso ao construir o primeiro compilador do Blood em Rust. À medida que o projeto crescia, os ciclos de compilação e teste abrandavam o ritmo dos agentes. A decisão foi drástica: reescrever o compilador no próprio Blood, com arquitetura incremental desde a base.</p>
+
+      <figure class="term-fig">
+        <div class="term-fig-bar"><i></i><i></i><i></i>really fast · benchmarks<span class="r">blood-lang.org</span></div>
+        <img src="img/blood-benchmarks.webp" alt="Benchmarks publicados em blood-lang.org">
+        <figcaption>Benchmarks divulgados pelo projeto mostram o foco no tempo de resposta entre cada alteração e a verificação seguinte.</figcaption>
+      </figure>
+
+      <h2>Como funciona por dentro</h2>
+      <p>Em vez de recompilar e retestar o projeto inteiro após uma alteração pequena, o Blood organiza o trabalho em torno de verificação granular e efeitos explícitos.</p>
+
+      <div class="stat-callout">
+        <div class="num">~0,2 s</div>
+        <p>Nas <strong>3,6 milhões de linhas</strong> do projeto, verificar uma alteração de uma única linha levou cerca de <strong>0,2 segundos</strong> com o verificador incremental.</p>
+      </div>
+
+      <div class="feature-grid">
+        <div class="feature-card">
+          <h3>blood check</h3>
+          <p>Só volta a verificar a parte do código que realmente mudou, evitando trabalho repetido em módulos intactos.</p>
+        </div>
+        <div class="feature-card">
+          <h3>blood test</h3>
+          <p>Salta automaticamente os testes que não foram afetados pela alteração, encurtando o ciclo de feedback do agente.</p>
+        </div>
+        <div class="feature-card">
+          <h3>needs e fails</h3>
+          <p>Cada função declara explicitamente os serviços de que precisa e os erros que pode devolver. Nos testes, basta trocar serviços reais por versões falsas — sem estado instável.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Nativo, WebAssembly e memória segura</h3>
+          <p>Garante segurança de memória sem garbage collector nem anotações manuais de lifetime, e compila tanto para binários nativos como para WebAssembly.</p>
+        </div>
+      </div>
+
+      <figure class="term-fig">
+        <div class="term-fig-bar"><i></i><i></i><i></i>effects · needs e fails<span class="r">blood-lang.org</span></div>
+        <img src="img/blood-effects.webp" alt="Exemplo de efeitos explícitos com needs e fails em Blood">
+        <figcaption>Com <code>needs</code> e <code>fails</code>, o compilador sabe exatamente que dependências externas e falhas cada função toca — facilitando testes determinísticos escritos por agentes.</figcaption>
+      </figure>
+
+      <p>A orientação para agentes aparece logo na porta de entrada: o site do Blood traz uma <strong>skill oficial para agentes</strong> e um <strong>prompt de instalação</strong> pronto a copiar na página inicial.</p>
+
+      <h2>O que a comunidade já construiu com o Blood</h2>
+      <p>Apesar de ter poucos dias de vida pública, já existem projetos reais publicados pela equipa e pela comunidade — incluindo renderização 3D e jogos leves em WebAssembly:</p>
+
+      <div class="builds-grid">
+        <div class="build-card">
+          <div class="thumb"><img src="img/build-bloodshot.webp" alt="Taça Celadon 3D renderizada no Bloodshot"></div>
+          <div class="bc-body">
+            <div class="bc-tag">3D · Estúdio</div>
+            <h3>Bloodshot</h3>
+            <p>Um estúdio de filme 3D escrito em Blood. Acima, o render da taça Celadon criado no projeto.</p>
+            <a href="https://github.com/anomalyco/bloodshot" target="_blank" rel="noopener noreferrer">Ver repositório ↗</a>
+          </div>
+        </div>
+        <div class="build-card">
+          <div class="thumb"><img src="img/build-bloom.webp" alt="Gameplay do BLOOM, port de Doom em 34 KB de WebAssembly"></div>
+          <div class="bc-body">
+            <div class="bc-tag">WebAssembly · 34 KB</div>
+            <h3>BLOOM</h3>
+            <p>Feito por Ryan Vogel: o episódio 1 do Doom a correr num motor WebAssembly de apenas 34 KB escrito em Blood.</p>
+            <a href="https://github.com/R44VC0RP/bloom" target="_blank" rel="noopener noreferrer">Ver repositório ↗</a>
+          </div>
+        </div>
+        <div class="build-card">
+          <div class="thumb"><img src="img/build-lastdrop.webp" alt="Jogo 3D Last Drop no browser"></div>
+          <div class="bc-body">
+            <div class="bc-tag">Browser 3D · ~30 KB</div>
+            <h3>Last Drop</h3>
+            <p>De Rohit (KRNL Studio): um jogo 3D no browser que o estúdio diz caber em cerca de 30 KB.</p>
+            <a href="https://krnl.studio/games/last-drop/" target="_blank" rel="noopener noreferrer">Abrir projeto ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <h2>Atenção: ainda é pré-alpha</h2>
+      <div class="warn-box">
+        <div class="warn-head">Aviso importante · Versão v0.0.25</div>
+        <p>O Blood está em fase <strong>pré-alpha</strong> e a própria documentação deixa os limites claros:</p>
+        <ul>
+          <li>A linguagem e as bibliotecas vão mudar sem garantia de compatibilidade antes da versão <code>1.0</code>.</li>
+          <li>O verificador de memória ainda tem lacunas conhecidas.</li>
+          <li>As componentes de criptografia e TLS não passaram por auditoria de segurança.</li>
+        </ul>
+        <p><strong>Resumo:</strong> vale a pena explorar e testar ideias, mas não é para colocar em produção.</p>
+      </div>
+
+      <h2>Porque isto importa</h2>
+      <p>Durante décadas, as linguagens de programação foram desenhadas pensando sobretudo em como humanos lêem e organizam código. Com agentes de IA a gerar, editar e testar código em segundos, o custo das esperas e dos testes frágeis mudou de escala.</p>
+      <p>Independentemente de o Blood chegar ou não a dominar o mercado, o sinal é claro: a próxima vaga de ferramentas de software está a ser desenhada de raiz para humanos <em>e</em> agentes trabalharem no mesmo ciclo rápido.</p>
+
+      <div class="sources-box">
+        <h3>Fontes verificadas</h3>
+        <ul class="sources-list">
+          <li><a href="https://blood-lang.org" target="_blank" rel="noopener noreferrer">blood-lang.org ↗</a></li>
+          <li><a href="https://github.com/anomalyco/blood" target="_blank" rel="noopener noreferrer">github.com/anomalyco/blood ↗</a></li>
+          <li><a href="https://github.com/anomalyco/bloodshot" target="_blank" rel="noopener noreferrer">github.com/anomalyco/bloodshot ↗</a></li>
+          <li><a href="https://github.com/R44VC0RP/bloom" target="_blank" rel="noopener noreferrer">github.com/R44VC0RP/bloom ↗</a></li>
+          <li><a href="https://krnl.studio/games/last-drop/" target="_blank" rel="noopener noreferrer">krnl.studio/games/last-drop ↗</a></li>
+        </ul>
+      </div>
+
+      <section class="cta-nl" aria-label="Subscrever a Kanda IA">
+        <div class="kicker">AI Newsletter by Kanda IA</div>
+        <h3>Acompanha as novidades de IA com a Kanda IA</h3>
+        <p>Recebe os resumos da comunidade de IA em Angola e segue-nos no Instagram para aprenderes a dominar a IA na tua vida pessoal e profissional.</p>
+        <div class="cta-actions">
+          <a class="btn" href="https://kandaia.ao/newsletter/#seguir">Subscrever grátis</a>
+          <a class="btn btn-g" href="https://www.instagram.com/kandaia.ao/" target="_blank" rel="noopener noreferrer">Seguir @kandaia.ao ↗</a>
+        </div>
+      </section>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <a class="logo" href="https://kandaia.ao/" aria-label="Kanda IA"><span>Kanda <b>IA</b></span></a>
+        <p>Aprender, experimentar e partilhar.</p>
+      </div>
+      <div>
+        <h4>Explorar</h4>
+        <ul>
+          <li><a href="https://kandaia.ao/aprender/">Aprender</a></li>
+          <li><a href="https://kandaia.ao/experimentar/">Experimentar</a></li>
+          <li><a href="https://kandaia.ao/comunidade/">Comunidade</a></li>
+          <li><a href="https://kandaia.ao/newsletter/">Newsletter</a></li>
+          <li><a class="footer-solution" href="https://kandaia.ao/solucoes/">Soluções para negócios</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Encontrar a Kanda</h4>
+        <ul>
+          <li><a href="https://www.instagram.com/kandaia.ao/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></li>
+          <li><a href="mailto:info@kandaia.ao">info@kandaia.ao</a></li>
+          <li><a href="https://kandaia.ao/newsletter/#seguir">Junte-se à comunidade</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <span>© 2026 Kanda IA · Angola</span>
+      <span>Sem anúncios ou rastreadores.</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
