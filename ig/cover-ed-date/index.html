@@ -144,6 +144,12 @@ h2{
   grid-template-columns:repeat(3,minmax(0,1fr));
   gap:4px;
 }
+.ig-item{
+  display:flex;
+  flex-direction:column;
+  gap:4px;
+  min-width:0;
+}
 .ig-cell{
   position:relative;
   aspect-ratio:3/4;
@@ -160,11 +166,11 @@ h2{
 }
 .ig-carousel-ico{
   position:absolute;
-  top:6%;
-  right:6%;
-  width:12%;
-  max-width:22px;
-  min-width:13px;
+  top:3.2%;
+  right:4.4%;
+  width:9.5%;
+  max-width:16px;
+  min-width:10px;
   aspect-ratio:1/1;
   pointer-events:none;
 }
@@ -173,32 +179,30 @@ h2{
   content:"";
   position:absolute;
   inset:0;
-  border-radius:3px;
+  border-radius:2px;
 }
 .ig-carousel-ico::before{
-  transform:translate(18%,-18%);
-  background:rgba(255,255,255,.58);
-  border:1px solid rgba(0,0,0,.22);
+  transform:translate(22%,-22%);
+  background:rgba(255,255,255,.45);
+  box-shadow:0 1px 3px rgba(0,0,0,.45);
 }
 .ig-carousel-ico::after{
-  background:#fff;
-  box-shadow:0 1px 4px rgba(0,0,0,.45);
+  background:rgba(255,255,255,.94);
+  box-shadow:0 1px 4px rgba(0,0,0,.55);
 }
 .ig-lbl{
-  position:absolute;
-  left:0;
-  right:0;
-  bottom:0;
-  padding:4px 6px;
-  background:rgba(0,0,0,.78);
-  color:#fff;
-  font:700 10px/1.1 var(--mono);
-  letter-spacing:.04em;
+  padding:4px 4px 2px;
+  color:#d4d4d4;
+  font:700 10px/1.15 var(--mono);
+  letter-spacing:.03em;
   text-transform:uppercase;
   text-align:center;
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
 }
-.ig-cell.current .ig-lbl{color:#a3a3a3}
-.ig-cell.opt .ig-lbl{color:var(--yel)}
+.ig-item.current .ig-lbl{color:#a3a3a3}
+.ig-item.opt .ig-lbl{color:var(--yel)}
 .ig-cell.filler{
   display:flex;
   align-items:center;
@@ -350,32 +354,45 @@ body.show-guides .ig-pill{
         <span class="muted">· grelha 3 colunas (3:4)</span>
       </div>
       <div class="ig-grid">
-        <div class="ig-cell current">
-          <img src="../2026-12-28/carousel/slide-01-cover.png" alt="Capa actual Ed. 38">
-          <span class="ig-carousel-ico" aria-hidden="true"></span>
+        <div class="ig-item current">
+          <div class="ig-cell">
+            <img src="../2026-12-28/carousel/slide-01-cover.png" alt="Capa actual Ed. 38">
+            <span class="ig-carousel-ico" aria-hidden="true"></span>
+          </div>
           <span class="ig-lbl">Actual</span>
         </div>
-        <div class="ig-cell opt">
-          <img src="option-a-topo.png" alt="Opção A: Bloco Edição + Data no Topo">
-          <span class="ig-carousel-ico" aria-hidden="true"></span>
+        <div class="ig-item opt">
+          <div class="ig-cell">
+            <img src="option-a-topo.png" alt="Opção A: Bloco Edição + Data no Topo">
+            <span class="ig-carousel-ico" aria-hidden="true"></span>
+          </div>
           <span class="ig-lbl">Opção A · Topo</span>
         </div>
-        <div class="ig-cell opt">
-          <img src="option-b-faixa.png" alt="Opção B: Faixa de Data e Edição">
-          <span class="ig-carousel-ico" aria-hidden="true"></span>
+        <div class="ig-item opt">
+          <div class="ig-cell">
+            <img src="option-b-faixa.png" alt="Opção B: Faixa de Data e Edição">
+            <span class="ig-carousel-ico" aria-hidden="true"></span>
+          </div>
           <span class="ig-lbl">Opção B · Faixa</span>
         </div>
-        <div class="ig-cell opt">
-          <img src="option-c-carimbo.png" alt="Opção C: Carimbo de Edição na Capa">
-          <span class="ig-carousel-ico" aria-hidden="true"></span>
+        <div class="ig-item opt">
+          <div class="ig-cell">
+            <img src="option-c-carimbo.png" alt="Opção C: Carimbo de Edição na Capa">
+            <span class="ig-carousel-ico" aria-hidden="true"></span>
+          </div>
           <span class="ig-lbl">Opção C · Carimbo</span>
         </div>
-        <div class="ig-cell opt">
-          <img src="option-d-revista.png" alt="Opção D: Capa Revista">
-          <span class="ig-carousel-ico" aria-hidden="true"></span>
+        <div class="ig-item opt">
+          <div class="ig-cell">
+            <img src="option-d-revista.png" alt="Opção D: Capa Revista">
+            <span class="ig-carousel-ico" aria-hidden="true"></span>
+          </div>
           <span class="ig-lbl">Opção D · Revista</span>
         </div>
-        <div class="ig-cell filler">Kanda IA<br>Ed. 38</div>
+        <div class="ig-item">
+          <div class="ig-cell filler">Kanda IA<br>Ed. 38</div>
+          <span class="ig-lbl">&nbsp;</span>
+        </div>
       </div>
     </div>
   </section>
