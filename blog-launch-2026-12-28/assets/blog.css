@@ -155,3 +155,7 @@
   .term-fig{box-shadow:5px 5px 0 var(--blood)}
   .cta-nl{padding:20px 18px}
 }
+
+#ultimos-do-blog{scroll-margin-top:120px}
+.blog-card-media.fit-contain{background:#0b0b0e;display:flex;align-items:center;justify-content:center}
+.blog-card-media.fit-contain img{object-fit:contain;width:100%;height:100%;background:#0b0b0e}
