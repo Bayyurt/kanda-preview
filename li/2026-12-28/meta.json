@@ -1,0 +1,24 @@
+{
+  "edition": "38",
+  "date": "2026-12-28",
+  "channel": "linkedin",
+  "linkedin_page_url": "https://www.linkedin.com/company/kandaia/",
+  "document_title": "AI Newsletter by Kanda IA · Ed. 38 (28 Dez 2026)",
+  "pdf_file": "kanda-newsletter-2026-12-28-ed38.pdf",
+  "pdf_bytes": 2140601,
+  "slide_count": 12,
+  "caption_chars": 1057,
+  "first_comment": "",
+  "layouts": [
+    "gazeta",
+    "cartaz",
+    "blueprint",
+    "frontpage",
+    "cartaz",
+    "gazeta",
+    "blueprint",
+    "frontpage",
+    "cartaz",
+    "gazeta"
+  ]
+}
