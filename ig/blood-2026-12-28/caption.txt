@@ -1,0 +1,27 @@
+Saiu uma linguagem de programação nova. Chama-se Blood.
+
+Veio da Anomaly, a equipa por trás do agente de código OpenCode.
+A primeira versão pública saiu a 22 de dezembro.
+
+Aproveitámos para explicar o básico:
+• o que é uma linguagem de programação
+• para que servem Python, JavaScript, C e Rust
+• porque é que ainda se inventam linguagens novas
+• o que o Blood faz de diferente
+
+A IA já escreve muito código.
+E o Blood já conta com agentes de código: o site dá um prompt para colar num agente.
+
+Atenção: o Blood ainda está em pré-alpha.
+Serve para experimentar, não para produtos a sério.
+
+Não precisas de aprender Blood.
+Mas perceber o básico ajuda-te a trabalhar melhor com IA.
+
+Qual é a linguagem de programação que já ouviste falar? Diz nos comentários.
+
+Segue a Kanda IA para aprenderes a dominar a IA na tua vida pessoal e profissional.
+
+Fontes: https://blood-lang.org · https://github.com/anomalyco/blood
+
+#KandaIA #IAemAngola #IAparaTodos #Programação #Blood
