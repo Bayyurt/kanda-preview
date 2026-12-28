@@ -1,0 +1,19 @@
+Como ligar o teu Gmail à IA e automatizar o básico.
+
+Um conector, ou plugin, é uma ponte entre a IA e uma app que já usas.
+Ligas o Gmail ao ChatGPT ou ao Claude.
+A IA passa a ler os teus emails e a preparar resumos, sempre com a tua autorização.
+
+Neste guia:
+→ O que é um conector ou plugin
+→ Como ligar o Gmail ao ChatGPT
+→ Como ligar o Gmail ao Claude
+→ Como pedir o resumo dos teus emails
+→ Como receber esse resumo todas as manhãs
+
+Guarda este post.
+Partilha com quem ainda copia e cola emails para a IA.
+
+kandaia.ao
+
+#KandaIA #IAemAngola #IAparaTodos
