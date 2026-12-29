@@ -1,0 +1,145 @@
+
+/* Nav Lab — 3 animated Riso top-nav designs */
+body[data-section="home"] .k-chrome{display:none!important}
+.nav-lab-bar{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);z-index:999;display:flex;align-items:center;gap:6px;padding:7px 10px;background:#0b1533;border:2px solid #ffe800;box-shadow:5px 5px 0 #ff48b0;font:700 11px/1 var(--mono);color:#fff;white-space:nowrap}
+.nav-lab-bar span{color:#ffe800;margin-right:4px;letter-spacing:.08em}
+.nav-lab-bar button{font:700 11px/1 var(--mono);padding:7px 10px;border:2px solid rgba(255,255,255,.35);background:transparent;color:#fff;cursor:pointer;text-transform:uppercase;letter-spacing:.05em;transition:all .14s ease}
+.nav-lab-bar button.on{background:#ffe800;color:#12204a;border-color:#09122e;box-shadow:2px 2px 0 #ff48b0}
+@media(max-width:760px){.nav-lab-bar{bottom:10px;padding:6px 7px;gap:4px}.nav-lab-bar span{display:none}.nav-lab-bar button{padding:7px 8px;font-size:10px}}
+
+/* Common reset inside nav lab */
+header.top .nav a::before,header.top .nav a::after{display:none!important;content:none!important}
+header.top .nav a{transform:none!important;outline:none!important;position:relative;overflow:hidden}
+
+/* ===== OPTION A: PRESS (straight solid Riso stamps + animated ink sheen sweep) ===== */
+body[data-nav="a"] header.top .nav{gap:8px!important;padding:4px 0!important}
+body[data-nav="a"] header.top .nav a{
+ font:800 14px/1 var(--cond)!important;
+ letter-spacing:.05em!important;
+ padding:9px 14px 8px!important;
+ min-height:34px!important;
+ border:2px solid #09122e!important;
+ background:var(--paper)!important;
+ color:var(--navy)!important;
+ box-shadow:3px 3px 0 var(--yel)!important;
+ transition:transform .16s cubic-bezier(.22,1,.36,1),box-shadow .16s cubic-bezier(.22,1,.36,1),background .14s ease!important;
+}
+body[data-nav="a"] header.top .nav a:nth-child(1){box-shadow:3px 3px 0 var(--pink)!important}
+body[data-nav="a"] header.top .nav a:nth-child(2){box-shadow:3px 3px 0 var(--blue)!important;background:var(--yel)!important}
+body[data-nav="a"] header.top .nav a:nth-child(3){box-shadow:3px 3px 0 var(--yel)!important}
+body[data-nav="a"] header.top .nav a:nth-child(4){box-shadow:3px 3px 0 var(--pink)!important;background:var(--blue)!important;color:#fffaf0!important}
+body[data-nav="a"] header.top .nav a:nth-child(5){box-shadow:3px 3px 0 var(--blue)!important}
+body[data-nav="a"] header.top .nav a::after{
+ content:""!important;
+ display:block!important;
+ position:absolute;inset:0;
+ background:linear-gradient(110deg,transparent 25%,rgba(255,255,255,.55) 48%,transparent 72%);
+ transform:translateX(-140%);
+ animation:navSheen 4.8s ease-in-out infinite;
+ pointer-events:none;
+}
+body[data-nav="a"] header.top .nav a:nth-child(2)::after{animation-delay:.35s}
+body[data-nav="a"] header.top .nav a:nth-child(3)::after{animation-delay:.7s}
+body[data-nav="a"] header.top .nav a:nth-child(4)::after{animation-delay:1.05s}
+body[data-nav="a"] header.top .nav a:nth-child(5)::after{animation-delay:1.4s}
+body[data-nav="a"] header.top .nav a:hover{
+ transform:translate(-2px,-3px)!important;
+ box-shadow:6px 6px 0 var(--pink)!important;
+}
+@keyframes navSheen{0%,55%{transform:translateX(-140%)}80%,100%{transform:translateX(140%)}}
+@media(max-width:760px){
+ body[data-nav="a"] header.top .nav{gap:5px!important}
+ body[data-nav="a"] header.top .nav a{padding:7px 8px 6px!important;font-size:11.5px!important;min-height:29px!important;box-shadow:2px 2px 0 var(--yel)!important}
+}
+
+/* ===== OPTION B: STRIP (connected editorial press-strip + live pulse dot + ink wipe) ===== */
+body[data-nav="b"] header.top .nav{
+ gap:0!important;
+ padding:0!important;
+ border:2px solid var(--yel)!important;
+ background:rgba(255,255,255,.04)!important;
+ box-shadow:4px 4px 0 var(--pink)!important;
+}
+body[data-nav="b"] header.top .nav a{
+ font:700 11.5px/1 var(--mono)!important;
+ letter-spacing:.07em!important;
+ padding:10px 14px!important;
+ min-height:34px!important;
+ border:0!important;
+ border-right:1.5px solid rgba(255,232,0,.35)!important;
+ background:transparent!important;
+ color:#fffaf0!important;
+ box-shadow:none!important;
+ overflow:visible!important;
+ z-index:1;
+ transition:color .18s ease!important;
+}
+body[data-nav="b"] header.top .nav a:last-child{border-right:0!important}
+body[data-nav="b"] header.top .nav a::after{
+ content:""!important;
+ display:block!important;
+ position:absolute;left:0;right:0;bottom:0;height:3px;
+ background:var(--yel);
+ z-index:-1;
+ transition:height .22s cubic-bezier(.22,1,.36,1),background .18s ease;
+}
+body[data-nav="b"] header.top .nav a:nth-child(1)::after{background:var(--pink)}
+body[data-nav="b"] header.top .nav a:nth-child(2)::after{background:var(--yel)}
+body[data-nav="b"] header.top .nav a:nth-child(3)::after{background:var(--blue)}
+body[data-nav="b"] header.top .nav a:nth-child(4)::after{background:var(--yel);animation:stripPulse 2.4s ease-in-out infinite}
+body[data-nav="b"] header.top .nav a:nth-child(5)::after{background:var(--pink)}
+body[data-nav="b"] header.top .nav a:hover{color:#12204a!important}
+body[data-nav="b"] header.top .nav a:hover::after{height:100%!important;background:var(--yel)!important}
+body[data-nav="b"] header.top .nav a:nth-child(4)::before{
+ content:""!important;
+ display:inline-block!important;
+ width:7px;height:7px;border-radius:50%;
+ background:#ffe800;margin-right:6px;
+ animation:dotBlink 1.3s ease-in-out infinite;
+}
+@keyframes dotBlink{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.25;transform:scale(.75)}}
+@keyframes stripPulse{0%,100%{opacity:1}50%{opacity:.55}}
+@media(max-width:760px){
+ body[data-nav="b"] header.top .nav{box-shadow:3px 3px 0 var(--pink)!important;width:100%!important}
+ body[data-nav="b"] header.top .nav a{flex:1 1 auto!important;justify-content:center;padding:8px 6px!important;font-size:9.8px!important;letter-spacing:.03em!important}
+ body[data-nav="b"] header.top .nav a:nth-child(4)::before{width:5px;height:5px;margin-right:4px}
+}
+
+/* ===== OPTION C: FLOAT (dark ink pills with breathing double-offset Riso layers) ===== */
+body[data-nav="c"] header.top .nav{gap:10px!important;padding:5px 0!important}
+body[data-nav="c"] header.top .nav a{
+ font:800 13.5px/1 var(--cond)!important;
+ letter-spacing:.06em!important;
+ padding:8px 13px 7px!important;
+ min-height:33px!important;
+ background:#12204a!important;
+ color:#fffaf0!important;
+ border:2px solid #fffaf0!important;
+ overflow:visible!important;
+ animation:floatBreath 3.2s ease-in-out infinite!important;
+ transition:background .16s ease,color .16s ease,border-color .16s ease,transform .16s ease,box-shadow .16s ease!important;
+}
+body[data-nav="c"] header.top .nav a:nth-child(1){border-color:var(--pink)!important;color:#fff!important;--sc:#ff48b0}
+body[data-nav="c"] header.top .nav a:nth-child(2){border-color:var(--yel)!important;color:var(--yel)!important;--sc:#ffe800;animation-delay:.4s!important}
+body[data-nav="c"] header.top .nav a:nth-child(3){border-color:#4fc3ff!important;color:#fff!important;--sc:#0078bf;animation-delay:.8s!important}
+body[data-nav="c"] header.top .nav a:nth-child(4){border-color:var(--yel)!important;color:var(--yel)!important;--sc:#ff48b0;animation-delay:1.2s!important}
+body[data-nav="c"] header.top .nav a:nth-child(5){border-color:var(--pink)!important;color:#fff!important;--sc:#ffe800;animation-delay:1.6s!important}
+@keyframes floatBreath{
+ 0%,100%{transform:translateY(0);box-shadow:3px 3px 0 var(--sc)}
+ 50%{transform:translateY(-2.5px);box-shadow:5px 5px 0 var(--sc)}
+}
+body[data-nav="c"] header.top .nav a:hover{
+ animation:none!important;
+ transform:translate(-2px,-3px)!important;
+ background:var(--yel)!important;
+ color:var(--navy)!important;
+ border-color:#09122e!important;
+ box-shadow:5px 5px 0 var(--pink)!important;
+}
+@media(max-width:760px){
+ body[data-nav="c"] header.top .nav{gap:6px!important}
+ body[data-nav="c"] header.top .nav a{padding:7px 7px 6px!important;font-size:11px!important;min-height:28px!important}
+}
+@media(prefers-reduced-motion:reduce){
+ header.top .nav a,header.top .nav a::after,header.top .nav a::before{animation:none!important}
+}
