@@ -56,6 +56,29 @@ header.top .nav a[data-i="3"]{--lit-bg:#ffe800;--lit-fg:#12204a;--lit-sh:#ff48b0
 header.top .nav a[data-i="4"]{--lit-bg:#f4eedf;--lit-fg:#12204a;--lit-sh:#ff48b0;--lit-rot:-1.8deg}
 
 /* The tiny living Kanda knot buddy hopping inside the nav! */
+
+/* Ensure idle items stay clean dark/white — only the knot-lit item explodes in Riso color! */
+header.top .nav a:nth-child(n){
+ background:transparent!important;
+ color:rgba(255,250,240,.78)!important;
+ box-shadow:none!important;
+ border:0!important;
+ transform:translateY(0) rotate(0deg)!important;
+}
+header.top .nav a:nth-child(n).is-lit{
+ color:var(--lit-fg,#12204a)!important;
+ background:var(--lit-bg,#ffe800)!important;
+ box-shadow:4px 4px 0 var(--lit-sh,#ff48b0)!important;
+ transform:translateY(-3px) rotate(var(--lit-rot,-2deg))!important;
+}
+header.top .nav a:nth-child(n):hover{
+ color:var(--lit-fg,#12204a)!important;
+ background:var(--lit-bg,#ffe800)!important;
+ box-shadow:4px 4px 0 var(--lit-sh,#ff48b0)!important;
+ transform:translateY(-3px) rotate(var(--lit-rot,-2deg))!important;
+}
+.nav-buddy{transition:left .48s cubic-bezier(.34,1.45,.64,1),top .48s cubic-bezier(.34,1.9,.64,1);top:-8px!important}
+
 .nav-buddy{
  position:absolute;
  z-index:4;
