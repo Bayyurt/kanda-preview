@@ -77,7 +77,7 @@ header.top .nav a:nth-child(n):hover{
  box-shadow:4px 4px 0 var(--lit-sh,#ff48b0)!important;
  transform:translateY(-3px) rotate(var(--lit-rot,-2deg))!important;
 }
-.nav-buddy{transition:left .48s cubic-bezier(.34,1.45,.64,1),top .48s cubic-bezier(.34,1.9,.64,1);top:-8px!important}
+.nav-buddy{transition:left .48s cubic-bezier(.34,1.45,.64,1),top .48s cubic-bezier(.34,1.9,.64,1);top:4px!important}
 
 .nav-buddy{
  position:absolute;
