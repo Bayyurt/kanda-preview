@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>LinkedIn Pack · Edição 39 · Kanda IA</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #f4eedf;
+      color: #12204a;
+      font-family: system-ui, -apple-system, Segoe UI, sans-serif;
+      line-height: 1.5;
+    }
+    .bar {
+      background: #12204a;
+      color: #f4eedf;
+      padding: 16px 24px;
+      border-bottom: 4px solid #ff48b0;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .bar strong { color: #ffe800; letter-spacing: 0.04em; }
+    .pill {
+      background: #ffe800;
+      color: #12204a;
+      font-weight: 700;
+      font-size: 12px;
+      padding: 5px 10px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      border: 2px solid #12204a;
+    }
+    .wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 28px 20px 56px;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      background: #ffe800;
+      color: #12204a;
+      font-weight: 700;
+      padding: 11px 18px;
+      border: 2.5px solid #12204a;
+      box-shadow: 5px 5px 0 #0078bf;
+      font-size: 15px;
+      cursor: pointer;
+    }
+    .btn.alt {
+      background: #fffaf0;
+      box-shadow: 5px 5px 0 #12204a;
+    }
+    .btn.blue {
+      background: #0078bf;
+      color: #fff;
+      box-shadow: 4px 4px 0 #ffe800;
+      padding: 8px 14px;
+      font-size: 13px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    .doc-meta {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      margin-bottom: 24px;
+      background: #fffaf0;
+      border: 2.5px solid #12204a;
+      padding: 10px 14px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13px;
+    }
+    .doc-meta b {
+      background: #12204a;
+      color: #ffe800;
+      padding: 3px 8px;
+      font-size: 11px;
+      letter-spacing: 0.06em;
+    }
+    h2 {
+      font-size: 17px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin: 30px 0 14px;
+      color: #12204a;
+      border-bottom: 3px solid #12204a;
+      padding-bottom: 6px;
+    }
+    .cap-panel {
+      max-width: 780px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .cap-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      font: 700 13px/1.2 ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    .fold-box {
+      background: #fffaf0;
+      border: 3px solid #12204a;
+      box-shadow: 7px 7px 0 #0078bf;
+      padding: 18px 20px;
+      font-size: 15px;
+      line-height: 1.55;
+      white-space: pre-wrap;
+    }
+    .fold-cut {
+      display: inline-block;
+      background: #ff48b0;
+      color: #fff;
+      font: 700 11px/1 ui-monospace, SFMono-Regular, Menlo, monospace;
+      padding: 3px 7px;
+      margin: 0 4px;
+      vertical-align: middle;
+    }
+    .fold-rest { opacity: 0.56; }
+    .caption-box {
+      background: #12204a;
+      color: #ffe800;
+      border: 3px solid #12204a;
+      padding: 20px 22px;
+      white-space: pre-wrap;
+      font: 14px/1.55 ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    .viewer {
+      max-width: 560px;
+      background: #fffaf0;
+      border: 3px solid #12204a;
+      box-shadow: 8px 8px 0 #0078bf;
+      overflow: hidden;
+    }
+    .viewer-stage {
+      position: relative;
+      background: #12204a;
+      aspect-ratio: 1080/1350;
+    }
+    .viewer-stage img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+    .viewer-bar {
+      padding: 12px 14px;
+      border-top: 3px solid #12204a;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font: 700 13px/1 ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    .viewer-nav {
+      display: flex;
+      gap: 8px;
+    }
+    .nav-btn {
+      background: #ffe800;
+      color: #12204a;
+      border: 2px solid #12204a;
+      padding: 7px 14px;
+      font: 700 13px/1 ui-monospace, SFMono-Regular, Menlo, monospace;
+      cursor: pointer;
+    }
+    .nav-btn:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+    .slide-card {
+      background: #fffaf0;
+      border: 3px solid #12204a;
+      box-shadow: 6px 6px 0 #0078bf;
+      overflow: hidden;
+    }
+    .slide-card img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .slide-cap {
+      padding: 9px 12px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      font-weight: 700;
+      border-top: 2px solid #12204a;
+      display: flex;
+      justify-content: space-between;
+    }
+    .sheet {
+      width: 100%;
+      height: auto;
+      border: 3px solid #12204a;
+      box-shadow: 8px 8px 0 #ff48b0;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <div class="bar">
+    <div><strong>KANDA IA</strong> · LinkedIn Pack · Edição 39 (qua 30 dez 2026)</div>
+    <div class="pill">PREVIEW ONLY · NOINDEX</div>
+  </div>
+  <div class="wrap">
+    <div class="actions">
+      <a class="btn" href="./kanda-newsletter-2026-12-30-ed39.pdf" download>Descarregar PDF Carousel (12 slides · 1.9 MB) →</a>
+      <a class="btn alt" href="./caption.txt">Ver caption.txt</a>
+      <a class="btn alt" href="./meta.json">Ver meta.json</a>
+    </div>
+    <div class="doc-meta">
+      <b>DOCUMENT TITLE</b>
+      <span>AI Newsletter by Kanda IA · Ed. 39 (30 Dez 2026)</span>
+    </div>
+
+    <h2>Copy do Post (LinkedIn)</h2>
+    <div class="cap-panel">
+      <div class="cap-meta">
+        <span>1121 / 3000 caracteres</span>
+        <span style="color:#005b93">Corte aproximado &laquo;…ver mais&raquo;: 210 caracteres</span>
+        <button type="button" class="btn blue" id="copyBtn">Copiar copy</button>
+      </div>
+      <div class="fold-box" aria-label="Pré-visualização do corte no LinkedIn">Enquanto uma startup angolana entra na Nvidia para treinar IA em línguas nacionais, os chips da IA estão a encarecer os telemóveis básicos em África.
+
+A Edição 39 da AI Newsletter by Kanda IA já está no ar. Eis<span class="fold-cut">…ver mais (~210)</span><span class="fold-rest"> o essencial desta edição:
+→ Angola: Startup angolana Diska entra no Nvidia Inception para voz em línguas nacionais
+→ África: Procura por chips de IA encarece telemóveis acessíveis em África
+→ FBI investiga roubo de código de dois modelos Gemini da Google
+→ Congresso dos EUA convoca cinco líderes de IA para audiência conjunta
+→ Singapura acusa Megaspeed por transferência de 160 milhões em servidores Nvidia
+
+E ainda: novos GPUs chineses da Moore Threads, módulo oculto removido do Claude Desktop, pré-visualizações do Codex Cloud no iPhone, robôs humanóides da XPeng e decisão judicial em Nova Deli sobre revisão humana.
+
+Passa os slides abaixo para ler o resumo completo e a Nota Kanda de cada história.
+
+Lê a edição completa com fontes originais e subscreve grátis em https://kandaia.ao/newsletter/2026-12-30/
+
+Qual destas histórias pesa mais no teu trabalho esta semana?
+
+#KandaIA #IAemAngola #IAparaTodos</span></div>
+      <pre class="caption-box" id="captionText">Enquanto uma startup angolana entra na Nvidia para treinar IA em línguas nacionais, os chips da IA estão a encarecer os telemóveis básicos em África.
+
+A Edição 39 da AI Newsletter by Kanda IA já está no ar. Eis o essencial desta edição:
+→ Angola: Startup angolana Diska entra no Nvidia Inception para voz em línguas nacionais
+→ África: Procura por chips de IA encarece telemóveis acessíveis em África
+→ FBI investiga roubo de código de dois modelos Gemini da Google
+→ Congresso dos EUA convoca cinco líderes de IA para audiência conjunta
+→ Singapura acusa Megaspeed por transferência de 160 milhões em servidores Nvidia
+
+E ainda: novos GPUs chineses da Moore Threads, módulo oculto removido do Claude Desktop, pré-visualizações do Codex Cloud no iPhone, robôs humanóides da XPeng e decisão judicial em Nova Deli sobre revisão humana.
+
+Passa os slides abaixo para ler o resumo completo e a Nota Kanda de cada história.
+
+Lê a edição completa com fontes originais e subscreve grátis em https://kandaia.ao/newsletter/2026-12-30/
+
+Qual destas histórias pesa mais no teu trabalho esta semana?
+
+#KandaIA #IAemAngola #IAparaTodos
+</pre>
+    </div>
+
+    <h2>Visualizador Carousel (PDF · 1080×1350)</h2>
+    <div class="viewer" id="viewer" tabindex="0" aria-label="Visualizador de slides do carrossel LinkedIn">
+      <div class="viewer-stage">
+        <img id="viewerImg" src="./slides/slide-01-cover.png" alt="Slide 01">
+      </div>
+      <div class="viewer-bar">
+        <span id="viewerLabel">01 / 12 · Capa</span>
+        <div class="viewer-nav">
+          <button type="button" class="nav-btn" id="prevBtn">← Anterior</button>
+          <button type="button" class="nav-btn" id="nextBtn">Seguinte →</button>
+        </div>
+      </div>
+    </div>
+
+    <h2>Todos os Slides (12 · 1080×1350)</h2>
+    <div class="grid"><div class="slide-card"><a href="./slides/slide-01-cover.png" target="_blank"><img src="./slides/slide-01-cover.png" alt="Slide 01 - Capa"></a><div class="slide-cap"><span>01 / 12</span><span>Capa</span></div></div><div class="slide-card"><a href="./slides/slide-02-story-01.png" target="_blank"><img src="./slides/slide-02-story-01.png" alt="Slide 02 - GAZETA"></a><div class="slide-cap"><span>02 / 12</span><span>GAZETA</span></div></div><div class="slide-card"><a href="./slides/slide-03-story-02.png" target="_blank"><img src="./slides/slide-03-story-02.png" alt="Slide 03 - CARTAZ"></a><div class="slide-cap"><span>03 / 12</span><span>CARTAZ</span></div></div><div class="slide-card"><a href="./slides/slide-04-story-03.png" target="_blank"><img src="./slides/slide-04-story-03.png" alt="Slide 04 - BLUEPRINT"></a><div class="slide-cap"><span>04 / 12</span><span>BLUEPRINT</span></div></div><div class="slide-card"><a href="./slides/slide-05-story-04.png" target="_blank"><img src="./slides/slide-05-story-04.png" alt="Slide 05 - FRONTPAGE"></a><div class="slide-cap"><span>05 / 12</span><span>FRONTPAGE</span></div></div><div class="slide-card"><a href="./slides/slide-06-story-05.png" target="_blank"><img src="./slides/slide-06-story-05.png" alt="Slide 06 - CARTAZ"></a><div class="slide-cap"><span>06 / 12</span><span>CARTAZ</span></div></div><div class="slide-card"><a href="./slides/slide-07-story-06.png" target="_blank"><img src="./slides/slide-07-story-06.png" alt="Slide 07 - GAZETA"></a><div class="slide-cap"><span>07 / 12</span><span>GAZETA</span></div></div><div class="slide-card"><a href="./slides/slide-08-story-07.png" target="_blank"><img src="./slides/slide-08-story-07.png" alt="Slide 08 - BLUEPRINT"></a><div class="slide-cap"><span>08 / 12</span><span>BLUEPRINT</span></div></div><div class="slide-card"><a href="./slides/slide-09-story-08.png" target="_blank"><img src="./slides/slide-09-story-08.png" alt="Slide 09 - FRONTPAGE"></a><div class="slide-cap"><span>09 / 12</span><span>FRONTPAGE</span></div></div><div class="slide-card"><a href="./slides/slide-10-story-09.png" target="_blank"><img src="./slides/slide-10-story-09.png" alt="Slide 10 - CARTAZ"></a><div class="slide-cap"><span>10 / 12</span><span>CARTAZ</span></div></div><div class="slide-card"><a href="./slides/slide-11-story-10.png" target="_blank"><img src="./slides/slide-11-story-10.png" alt="Slide 11 - GAZETA"></a><div class="slide-cap"><span>11 / 12</span><span>GAZETA</span></div></div><div class="slide-card"><a href="./slides/slide-12-cta.png" target="_blank"><img src="./slides/slide-12-cta.png" alt="Slide 12 - Fecho / CTA"></a><div class="slide-cap"><span>12 / 12</span><span>Fecho / CTA</span></div></div></div>
+
+    <h2>Contact Sheet</h2>
+    <a href="./contact-sheet.png" target="_blank"><img class="sheet" src="./contact-sheet.png" alt="Contact sheet 12 slides"></a>
+  </div>
+  <script>
+    const slides = [{"src": "slides/slide-01-cover.png", "label": "01 / 12 · Capa"}, {"src": "slides/slide-02-story-01.png", "label": "02 / 12 · GAZETA"}, {"src": "slides/slide-03-story-02.png", "label": "03 / 12 · CARTAZ"}, {"src": "slides/slide-04-story-03.png", "label": "04 / 12 · BLUEPRINT"}, {"src": "slides/slide-05-story-04.png", "label": "05 / 12 · FRONTPAGE"}, {"src": "slides/slide-06-story-05.png", "label": "06 / 12 · CARTAZ"}, {"src": "slides/slide-07-story-06.png", "label": "07 / 12 · GAZETA"}, {"src": "slides/slide-08-story-07.png", "label": "08 / 12 · BLUEPRINT"}, {"src": "slides/slide-09-story-08.png", "label": "09 / 12 · FRONTPAGE"}, {"src": "slides/slide-10-story-09.png", "label": "10 / 12 · CARTAZ"}, {"src": "slides/slide-11-story-10.png", "label": "11 / 12 · GAZETA"}, {"src": "slides/slide-12-cta.png", "label": "12 / 12 · Fecho / CTA"}];
+    let idx = 0;
+    const imgEl = document.getElementById('viewerImg');
+    const lblEl = document.getElementById('viewerLabel');
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+    function showSlide(n) {
+      idx = Math.max(0, Math.min(slides.length - 1, n));
+      imgEl.src = slides[idx].src;
+      imgEl.alt = slides[idx].label;
+      lblEl.textContent = slides[idx].label;
+      prevBtn.disabled = idx === 0;
+      nextBtn.disabled = idx === slides.length - 1;
+    }
+    prevBtn.addEventListener('click', () => showSlide(idx - 1));
+    nextBtn.addEventListener('click', () => showSlide(idx + 1));
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowLeft') showSlide(idx - 1);
+      if (e.key === 'ArrowRight') showSlide(idx + 1);
+    });
+    showSlide(0);
+
+    const copyBtn = document.getElementById('copyBtn');
+    copyBtn.addEventListener('click', async () => {
+      const text = document.getElementById('captionText').textContent;
+      try {
+        await navigator.clipboard.writeText(text);
+        copyBtn.textContent = 'Copiado!';
+        setTimeout(() => copyBtn.textContent = 'Copiar copy', 1600);
+      } catch {
+        copyBtn.textContent = 'Seleciona manualmente';
+      }
+    });
+  </script>
+</body>
+</html>

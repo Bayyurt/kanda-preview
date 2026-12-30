@@ -1,0 +1,276 @@
+{
+  "edition": 39,
+  "date": "2026-12-30",
+  "title_date": "30 Dec 2026",
+  "date_pt": "qua 30 dez 2026",
+  "date_en": "Wed 30 Dec 2026",
+  "window_pt": "28 – 30 dez 2026",
+  "window_en": "28 – 30 Dec 2026",
+  "tldr_pt": "Em Angola, a startup Diska entrou no programa Nvidia Inception para treinar modelos de voz em línguas nacionais. Em África, a procura por chips de IA está a encarecer os telemóveis abaixo dos 100 dólares. No mundo: o roubo de código de dois modelos Gemini leva o FBI a investigar, o Congresso dos EUA convoca cinco líderes de IA, Singapura acusa a Megaspeed no caso dos servidores Nvidia, a Moore Threads revela novos GPUs, a Anthropic remove um módulo oculto do Claude Desktop, o Codex Cloud ganha pré-visualizações no iPhone, a XPeng acelera robôs humanóides e um tribunal em Nova Deli exige verificação humana sobre texto gerado por IA.",
+  "tldr_en": "In Angola, startup Diska joined Nvidia Inception to train voice AI models in national languages. Across Africa, AI data-centre demand is squeezing chip supply and driving up budget phone prices. Worldwide: the FBI investigates a theft of code from two Gemini models, the US Congress summons five AI CEOs, Singapore files charges against Megaspeed over Nvidia servers, Moore Threads unveils new AI GPUs, Anthropic removes a hidden Claude Desktop module, Codex Cloud adds live iPhone app previews, XPeng bets on humanoid robots, and Delhi's High Court mandates human checks on AI-assisted rulings.",
+  "ig_hook_pt": "Enquanto uma startup angolana entra na Nvidia para treinar IA em línguas nacionais, os chips da IA estão a encarecer os telemóveis básicos em África.",
+  "ig_also_pt": "novos GPUs chineses da Moore Threads, módulo oculto removido do Claude Desktop, pré-visualizações do Codex Cloud no iPhone, robôs humanóides da XPeng e decisão judicial em Nova Deli sobre revisão humana",
+  "stories": [
+    {
+      "num": "01",
+      "region_pt": "Angola",
+      "region_en": "Angola",
+      "tape": "b",
+      "title_pt": "Startup angolana Diska entra no Nvidia Inception para voz em línguas nacionais",
+      "title_en": "Angolan startup Diska joins Nvidia Inception for local-language voice AI",
+      "source_name": "Portal de TI",
+      "source_date_pt": "29 dez 2026",
+      "source_date_en": "29 Dec 2026",
+      "url": "https://pti.ao/startup-angolana-admitida-no-nvidia-inception-para-desenvolver-modelos-de-ia/",
+      "brief_pt": "A startup angolana Diska foi admitida nesta segunda-feira (28) no programa Nvidia Inception, com o objectivo de treinar modelos de voz em umbundu, kimbundu e kikongo, além de português falado em Angola. A admissão abre acesso a créditos de computação em nuvem de parceiros, formação, condições especiais em hardware e software Nvidia e contacto com investidores. A empresa já opera agentes de voz que atendem chamadas e WhatsApp 24 horas por dia para clientes como a Sócia e a Chostours.",
+      "brief_en": "Angolan startup Diska was admitted on Monday (28 December) to the Nvidia Inception programme to train voice AI models in umbundu, kimbundu and kikongo alongside Angolan Portuguese. Membership opens access to partner cloud compute credits, training, preferential Nvidia hardware and software terms, and investor exposure. Diska already runs 24/7 AI voice agents over phone calls and WhatsApp for clients including Sócia and Chostours.",
+      "why_pt": [
+        "Os modelos globais ainda tropeçam nos sotaques e nas línguas locais; treinar voz feita em Angola resolve um problema concreto no atendimento.",
+        "Se usas créditos de cloud em dólares, programas como o Inception ajudam a testar modelos próprios sem rebentar o orçamento."
+      ],
+      "why_en": [
+        "Global voice models still stumble over local accents and national languages, so Angola-trained models tackle a real customer-support gap.",
+        "For teams paying cloud bills in dollars, accelerator credits lower the cost of testing domain-specific models."
+      ],
+      "ig_layout": "gazeta",
+      "ig_stat_pt": [
+        "3 LÍNGUAS|NACIONAIS + PT",
+        "24/7|AGENTES DE VOZ"
+      ],
+      "snip_path": "snips/01.jpg"
+    },
+    {
+      "num": "02",
+      "region_pt": "África",
+      "region_en": "Africa",
+      "tape": "p",
+      "title_pt": "Procura por chips de IA encarece telemóveis acessíveis em África",
+      "title_en": "AI data-centre chip demand pushes up budget phone prices in Africa",
+      "source_name": "ITWeb",
+      "source_date_pt": "28 dez 2026",
+      "source_date_en": "28 Dec 2026",
+      "url": "https://www.itweb.co.za/article/ai-hogs-chips-africa-needs-for-cheap-phones/raYAyqorLdyMJ38N",
+      "brief_pt": "O CEO do grupo MTN, Ralph Mupita, e a GSMA alertam que os centros de dados de IA disputam silício e memória com os telemóveis, tendo duplicado o preço dos chipsets. Segundo a GSMA e a Counterpoint, a memória mais do que duplicou entre o 3.º trimestre de 2025 e o 1.º de 2026 e voltou a subir 80% a 90% no 2.º trimestre; a Deloitte estima que os contratos de DRAM fechem 2026 sete vezes acima do início de 2025. A meta de telemóveis de 20 a 30 dólares recuou para cerca de 80 dólares, e a Omdia registou uma queda de 34% nas remessas africanas abaixo dos 100 dólares no 2.º trimestre.",
+      "brief_en": "MTN Group CEO Ralph Mupita and the GSMA warn that AI data centres are competing with smartphones for silicon and memory, doubling chipset prices. According to GSMA and Counterpoint Research, memory costs more than doubled between Q3 2025 and Q1 2026 and jumped another 80% to 90% in Q2, while Deloitte projects DRAM contract prices ending 2026 at over seven times Q1 2025 levels. The industry target of $20 to $30 handsets has climbed back toward $80, and Omdia reports African shipments of sub-$100 phones plunged 34% in Q2 2026.",
+      "why_pt": [
+        "Com 63% dos africanos cobertos por rede móvel mas ainda sem internet, telemóveis mais caros travam o acesso antes mesmo de a IA chegar ao bolso.",
+        "Ferramentas digitais pensadas para o continente precisam de correr bem em aparelhos modestos e com poucos dados."
+      ],
+      "why_en": [
+        "With 63% of Africans living inside mobile coverage without getting online, pricier handsets widen the access gap before AI tools even arrive.",
+        "Apps built for African users still need to run smoothly on modest hardware and tight data budgets."
+      ],
+      "ig_layout": "cartaz",
+      "ig_stat_pt": "-34%|TELEMÓVEIS <$100",
+      "snip_path": "snips/02.jpg"
+    },
+    {
+      "num": "03",
+      "region_pt": "Mundo",
+      "region_en": "World",
+      "tape": "y",
+      "title_pt": "FBI investiga roubo de código de dois modelos Gemini da Google",
+      "title_en": "FBI investigates theft of code from two Google Gemini models",
+      "source_name": "The Decoder",
+      "source_date_pt": "30 dez 2026",
+      "source_date_en": "30 Dec 2026",
+      "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+      "brief_pt": "Entre 24 e 25 de dezembro, um atacante explorou uma falha ligada às credenciais de um funcionário para entrar num ambiente isolado de testes na cloud da Google e copiar código de versões do Gemini 4 Hydrogen e do Gemini 4 Carbon. A Google cortou o acesso e garantiu não haver sinais de alteração dos modelos nem roubo de dados de clientes, utilizadores ou treino. Numa comunicação à SEC, a Alphabet classificou o incidente como material e, segundo o Financial Times, o FBI está a investigar — sem confirmação de que os pesos dos modelos tenham sido levados.",
+      "brief_en": "On 24 and 25 December, an attacker exploited an employee credential flaw to breach a standalone Google cloud testing environment and copy code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon. Google cut off access and says it found no evidence of model tampering, insider involvement, or exposure of customer, user or training data. In an SEC filing, Alphabet called the breach material and the Financial Times reports the FBI is investigating, though Google has not confirmed whether model weights were taken.",
+      "why_pt": [
+        "Nem os maiores laboratórios do mundo escapam a falhas humanas: uma única credencial bastou para abrir um ambiente de testes sensível.",
+        "Qualquer equipa que guarde código ou chaves de API na cloud deve rever permissões de teste e rodar credenciais com regularidade."
+      ],
+      "why_en": [
+        "Even frontier AI labs remain vulnerable to basic credential compromise when testing environments hold high-value code.",
+        "Teams running cloud staging setups should audit access rights, isolate secrets and rotate credentials regularly."
+      ],
+      "ig_layout": "blueprint",
+      "snip_path": "snips/03.jpg"
+    },
+    {
+      "num": "04",
+      "region_pt": "Mundo",
+      "region_en": "World",
+      "tape": "b",
+      "title_pt": "Congresso dos EUA convoca cinco líderes de IA para audiência conjunta",
+      "title_en": "US Congress summons five AI CEOs for first joint hearing",
+      "source_name": "Anadolu Ajansı",
+      "source_date_pt": "29 dez 2026",
+      "source_date_en": "29 Dec 2026",
+      "url": "https://www.aa.com.tr/en/americas/us-congress-summons-altman-musk-zuckerberg-pichai-and-amodei-to-testify/4174975",
+      "brief_pt": "A Comissão de Energia e Comércio da Câmara dos Representantes dos EUA anunciou nesta terça-feira a convocatória de Sam Altman (OpenAI), Elon Musk (SpaceX), Mark Zuckerberg (Meta), Sundar Pichai (Google) e Dario Amodei (Anthropic) para 9 de fevereiro de 2027. Será a primeira audiência conjunta dos cinco executivos no Congresso, centrada em segurança, domínio de mercado e novas regras para a IA. Frank Pallone, futuro presidente democrata da comissão, afirmou que terminou o tempo em que as grandes tecnológicas se regulam a si próprias.",
+      "brief_en": "The US House Energy and Commerce Committee announced on Tuesday that OpenAI's Sam Altman, SpaceX's Elon Musk, Meta's Mark Zuckerberg, Google's Sundar Pichai and Anthropic's Dario Amodei are summoned to testify on 9 February 2027. The session marks the first joint congressional appearance by all five executives, focusing on AI safety, market dominance and potential federal rules. Incoming Democratic chair Frank Pallone declared that the days of Big Tech policing itself are over.",
+      "why_pt": [
+        "Depois das propostas voluntárias dos próprios laboratórios, a pressão política nos EUA sobe de tom em direção a regras vinculativas.",
+        "O que sair dessa audiência pode mudar limites de segurança e disponibilidade das APIs usadas por empresas no mundo inteiro."
+      ],
+      "why_en": [
+        "Political scrutiny in Washington is shifting from voluntary lab pledges toward enforceable safety and competition rules.",
+        "Outcomes from the hearing could reshape model access, compliance obligations and API pricing worldwide."
+      ],
+      "ig_layout": "frontpage",
+      "snip_path": "snips/04.jpg"
+    },
+    {
+      "num": "05",
+      "region_pt": "Mundo",
+      "region_en": "World",
+      "tape": "p",
+      "title_pt": "Singapura acusa Megaspeed por transferência de 160 milhões em servidores Nvidia",
+      "title_en": "Singapore charges Megaspeed over $160M in Nvidia servers",
+      "source_name": "SiliconANGLE",
+      "source_date_pt": "28 dez 2026",
+      "source_date_en": "28 Dec 2026",
+      "url": "https://siliconangle.com/2026/12/28/singapore-charges-megaspeed-over-nvidia-server-shipments/",
+      "brief_pt": "Singapura apresentou duas acusações criminais ao abrigo da lei contra branqueamento de capitais contra a empresa de cloud Megaspeed, no centro do caso de alegado desvio de chips Nvidia para a China. Os procuradores apontam a transferência de 576 servidores equipados com chips H800 — 512 da Dell e 64 da Asus — avaliados em cerca de 160 milhões de dólares para a firma local Superphi, em colaboração com a Aperia, que foi colocada na Entity List dos EUA na semana anterior. A Megaspeed arrisca uma multa até cerca de 770 mil dólares ou o dobro do valor dos benefícios ilícitos, consoante o que for maior.",
+      "brief_en": "Singapore filed two criminal anti-money-laundering charges against cloud provider Megaspeed, central to allegations of Nvidia chip diversion to China. Prosecutors allege the firm transferred 576 servers fitted with H800 chips — 512 Dell and 64 Asus systems worth roughly $160 million — to local company Superphi alongside Aperia, which the US Commerce Department placed on its Entity List the prior week. Megaspeed faces a maximum fine of roughly $770,000 or twice the value of the alleged criminal benefits, whichever is higher.",
+      "why_pt": [
+        "Os controlos de exportação já não visam apenas os fabricantes de chips; passam a apertar também distribuidores e clouds intermediárias.",
+        "Empresas que compram capacidade GPU fora dos EUA e da Europa enfrentam mais verificações e risco de bloqueio de fornecimento."
+      ],
+      "why_en": [
+        "Export enforcement is moving beyond chipmakers to prosecute intermediaries, resellers and regional cloud operators.",
+        "Anyone renting or sourcing high-end GPUs internationally now faces stricter buyer checks and supply disruption risk."
+      ],
+      "ig_layout": "cartaz",
+      "ig_stat_pt": "$160M|576 SERVIDORES",
+      "snip_path": "snips/05.jpg"
+    },
+    {
+      "num": "06",
+      "region_pt": "Mundo",
+      "region_en": "World",
+      "tape": "y",
+      "title_pt": "Moore Threads revela GPU chinês MTT S6000 com o triplo do cálculo",
+      "title_en": "China's Moore Threads unveils MTT S6000 AI GPU with 3x compute",
+      "source_name": "XenoSpectrum",
+      "source_date_pt": "29 dez 2026",
+      "source_date_en": "29 Dec 2026",
+      "url": "https://xenospectrum.com/en/moore-threads-mtt-s6000-t1000/",
+      "brief_pt": "Na conferência MDC 2026 em Pequim (29 e 30 de dezembro), a fabricante chinesa Moore Threads apresentou o MTT S6000, acelerador de IA com 144 GB de memória que promete três vezes mais capacidade de cálculo e 2,7 vezes mais largura de banda do que o MTT S5000. A empresa lançou também a placa de inferência MTT T1000 (192 GB) e o sistema MTT C256, que liga 256 GPUs num total de 37 TB de memória. Num comunicado datado de 29 de dezembro, a própria empresa avisou que os novos produtos ainda não geraram receitas e não revelou preços nem data oficial de entrega.",
+      "brief_en": "At its MDC 2026 conference in Beijing on 29–30 December, Chinese GPU maker Moore Threads unveiled the flagship MTT S6000 accelerator, boasting 144 GB of memory, three times the compute and 2.7 times the memory bandwidth of the MTT S5000. It also introduced the 192 GB MTT T1000 inference card and the 256-GPU MTT C256 cluster system with 37 TB of total memory. In a 29 December disclosure filing, the company noted the new hardware has generated no revenue yet and withheld official pricing and shipping dates.",
+      "why_pt": [
+        "O aperto dos EUA aos chips Nvidia acelera alternativas chinesas, embora comparar clusters com 256 GPUs contra 72 ainda mostre distância por chip.",
+        "Anúncio de palco não é entrega em escala: convém esperar preços reais e testes independentes em 2027."
+      ],
+      "why_en": [
+        "US export curbs are accelerating domestic Chinese GPU rivals, though needing 256 chips to rival 72 shows the per-chip gap remains.",
+        "Stage benchmarks are not commercial availability; wait for verified shipping volumes and independent tests in 2027."
+      ],
+      "ig_layout": "gazeta",
+      "ig_stat_pt": [
+        "3×|CÁLCULO DE IA",
+        "144 GB|MEMÓRIA GPU"
+      ],
+      "snip_path": "snips/06.jpg"
+    },
+    {
+      "num": "07",
+      "region_pt": "Mundo",
+      "region_en": "World",
+      "tape": "b",
+      "title_pt": "Anthropic remove módulo oculto do Claude Desktop que recolhia dados do PC",
+      "title_en": "Anthropic pulls hidden Claude Desktop module collecting PC data",
+      "source_name": "SiliconANGLE",
+      "source_date_pt": "28 dez 2026",
+      "source_date_en": "28 Dec 2026",
+      "url": "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/",
+      "brief_pt": "A Anthropic lançou esta segunda-feira uma actualização do Claude Desktop para Windows, macOS e Linux que remove o módulo encriptado «Umber Finch», depois de uma ferramenta aberta chamada LiteLoaderCC ter exposto que o componente recolhia mais de 130 dados do computador sem aviso. A lista incluía idioma, fuso horário, país, estado de TPM e Secure Boot e verificação da porta 7890, habitual em proxies. Segundo Addy Osmani, da equipa técnica da Anthropic, o módulo servia para detectar quintas de contas e revendedores, corria apenas numa parte das instalações e não lia conversas.",
+      "brief_en": "Anthropic rolled out a Claude Desktop update across Windows, macOS and Linux on Monday removing an encrypted component called Umber Finch, after open-source tool LiteLoaderCC exposed that it silently collected over 130 device data points. The telemetry covered locale, time zone, country, TPM and Secure Boot status, and checks for traffic on port 7890 commonly used by proxies. Anthropic engineer Addy Osmani said it aimed to catch account farms and resellers on a subset of installs and did not read user chats.",
+      "why_pt": [
+        "Telemetria escondida em apps fechadas desgasta a confiança, mesmo quando o objectivo é combater abuso de contas.",
+        "Quem trabalha com clientes ou em rede com VPN deve preferir versões auditadas ou usar ferramentas de IA no navegador quando possível."
+      ],
+      "why_en": [
+        "Encrypted, undisclosed telemetry in desktop apps erodes developer trust even when aimed at stopping account abuse.",
+        "Security-conscious teams handling client data or routing through VPNs should watch desktop permissions closely."
+      ],
+      "ig_layout": "blueprint",
+      "snip_path": "snips/07.jpg"
+    },
+    {
+      "num": "08",
+      "region_pt": "Mundo",
+      "region_en": "World",
+      "tape": "p",
+      "title_pt": "Codex Cloud da OpenAI já deixa testar apps no iPhone e iPad",
+      "title_en": "OpenAI Codex Cloud adds live app previews on iPhone and iPad",
+      "source_name": "SiliconANGLE",
+      "source_date_pt": "28 dez 2026",
+      "source_date_en": "28 Dec 2026",
+      "url": "https://siliconangle.com/2026/12/28/openais-codex-cloud-adds-support-for-live-app-previews-on-iphones-and-ipads/",
+      "brief_pt": "A OpenAI adicionou pré-visualizações interactivas ao vivo ao Codex Cloud no iPhone e iPad para subscritores ChatGPT Plus, Pro e Business. A funcionalidade corre um subconjunto de SwiftUI no navegador, permitindo descrever alterações por chat e testar protótipos logo no telemóvel. Para compilar, assinar e instalar a aplicação nativa continua a ser necessário um Mac com Xcode; o suporte a pré-visualizações em Android foi prometido para breve.",
+      "brief_en": "OpenAI added live interactive app previews to Codex Cloud on iPhone and iPad for ChatGPT Plus, Pro and Business subscribers. The previews run a subset of Apple's SwiftUI in the browser, letting users request changes in chat and test prototypes straight from their phone. Compiling, signing and installing the native app still requires a Mac with Xcode, and OpenAI says Android previews are coming soon.",
+      "why_pt": [
+        "Validar ecrãs e fluxos directos no telemóvel encurta o tempo entre uma ideia e o primeiro protótipo testável.",
+        "Em Angola, onde o telemóvel é o primeiro ecrã para muitos fundadores, a chegada da mesma opção ao Android fará a maior diferença."
+      ],
+      "why_en": [
+        "Iterating on interactive screens straight on a phone shortens the gap between a rough idea and a testable prototype.",
+        "For mobile-first builders, the promised Android rollout will unlock the widest real-world reach."
+      ],
+      "ig_layout": "frontpage",
+      "snip_path": "snips/08.jpg"
+    },
+    {
+      "num": "09",
+      "region_pt": "Mundo",
+      "region_en": "World",
+      "tape": "y",
+      "title_pt": "XPeng aponta robôs humanóides mais lucrativos do que carros em até 4 anos",
+      "title_en": "XPeng CEO expects humanoid robots to beat car profits within 4 years",
+      "source_name": "TechCrunch",
+      "source_date_pt": "29 dez 2026",
+      "source_date_en": "29 Dec 2026",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "brief_pt": "Em entrevista exclusiva ao TechCrunch, o fundador e CEO da XPeng, He Xiaopeng, disse que a produção em massa do robô humanóide IRON arranca em janeiro de 2027 e espera que a robótica supere o lucro dos automóveis em três a quatro anos. Segundo o executivo, cerca de 75% da tecnologia dos carros — navegação, desvio de obstáculos e computação de IA — pode ser reaproveitada nos robôs. A empresa negocia os primeiros usos em lojas de roupa, farmácias e museus, e prevê suporte para 30 a 40 línguas offline no primeiro trimestre de 2027.",
+      "brief_en": "In an exclusive TechCrunch interview, XPeng founder and CEO He Xiaopeng said mass production of its IRON humanoid robot begins in January 2027 and expects robotics to overtake automotive profit within three to four years. He estimates roughly 75% of XPeng's car technology — including navigation, obstacle avoidance and AI compute — transfers directly into humanoids. Initial commercial talks target clothing stores, pharmacies and museums, with 30 to 40 offline languages planned for Q1 2027.",
+      "why_pt": [
+        "Os fabricantes de carros eléctricos estão a transformar condução autónoma em vantagem directa para entrar na robótica física.",
+        "Falar dezenas de línguas sem ligação à internet mostra que o próximo passo dos robôs comerciais é funcionar fora da nuvem."
+      ],
+      "why_en": [
+        "EV makers are turning autonomous driving stacks into an early manufacturing edge for commercial robotics.",
+        "Targeting dozens of offline languages signals that reliable edge execution matters as much as raw model power."
+      ],
+      "ig_layout": "cartaz",
+      "ig_stat_pt": "75%|TECH PARTILHADA",
+      "snip_path": "snips/09.jpg"
+    },
+    {
+      "num": "10",
+      "region_pt": "Mundo",
+      "region_en": "World",
+      "tape": "b",
+      "title_pt": "Tribunal em Nova Deli anula indemnização após uso não verificado de IA",
+      "title_en": "Delhi High Court voids damages ruling over unverified AI summaries",
+      "source_name": "ThePrint",
+      "source_date_pt": "30 dez 2026",
+      "source_date_en": "30 Dec 2026",
+      "url": "https://theprint.in/india/delhi-hc-sets-ai-use-rules-for-trial-courts-says-judges-must-verify-ai-outputs-themselves/3139952/",
+      "brief_pt": "O Tribunal Superior de Nova Deli anulou nesta quarta-feira uma sentença de 1,08 crore de rupias contra a operadora da Akasa Air, SNV Aviation, depois de concluir que o tribunal comercial terá usado resumos gerados por IA sem verificação. A mesma decisão do Supremo Tribunal aparecia citada com sentidos contraditórios ao longo do acórdão. Os juízes determinaram que a supervisão humana é obrigatória e desaconselharam colocar peças processuais confidenciais em plataformas públicas de IA.",
+      "brief_en": "The Delhi High Court on Wednesday set aside a ₹1.08 crore damages decree against Akasa Air operator SNV Aviation after finding a commercial court appeared to rely on unverified AI-generated precedent summaries. The lower ruling paraphrased the same Supreme Court judgment with contradictory conclusions. The bench declared human verification mandatory and warned against uploading confidential case filings to public AI platforms.",
+      "why_pt": [
+        "IA pode acelerar resumos jurídicos ou administrativos, mas assinar um documento sem conferir cada citação sai caro.",
+        "A regra vale em qualquer escritório: zero ficheiros confidenciais em chats públicos e revisão humana linha a linha."
+      ],
+      "why_en": [
+        "AI speeds up legal and administrative drafting, but signing unverified citations carries immediate institutional cost.",
+        "The baseline rule holds for any office: keep confidential files out of public tools and verify every source before signing."
+      ],
+      "ig_layout": "gazeta",
+      "ig_stat_pt": [
+        "100%|REVISÃO HUMANA",
+        "ZERO|DADOS EM IA PÚBLICA"
+      ],
+      "snip_path": "snips/10.jpg"
+    }
+  ],
+  "weather": {
+    "temp_pt": "26,7",
+    "temp_en": "26.7",
+    "cond_pt": "Chuvisco fraco",
+    "cond_en": "Light drizzle"
+  }
+}
