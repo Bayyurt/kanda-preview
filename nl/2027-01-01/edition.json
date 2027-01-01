@@ -1,0 +1,295 @@
+{
+  "edition": 40,
+  "date": "2027-01-01",
+  "title_date": "01 Jan 2027",
+  "date_pt": "sex 01 jan 2027",
+  "date_en": "Fri 01 Jan 2027",
+  "window_pt": "30 dez 2026 – 01 jan 2027",
+  "window_en": "30 Dec 2026 – 01 Jan 2027",
+  "tldr_pt": "Em Angola, a adopção do protocolo IPv6 sobe para 18,7% e o país consolida o 2.º lugar na SADC. Em África, modelos de voz em línguas locais repetem a trajectória comercial do mobile money. No mundo: a OpenAI publica 55 artigos matemáticos com Lean, uma acção colectiva processa a Anthropic por varrimentos locais do Claude Desktop, a Google leva criptografia pós-quântica ao Android 12 e isola o Gemini, o CEO da Microsoft AI alerta para um choque de agentes autónomos em 2027, um escritor australiano premiado é acusado de gerar romances com IA, a chinesa Sand.ai abre os pesos do MAGI-2 de 482B, a despesa global com cibersegurança em IA vai disparar para 86 mil milhões de dólares e o TechCrunch lista o encerramento de startups de vibe-coding.",
+  "tldr_en": "In Angola, IPv6 adoption climbs to 18.7% as the country secures second place across SADC. Across Africa, indigenous-language voice AI models follow the commercial path of mobile money. Worldwide: OpenAI releases 55 math papers verified in Lean, a federal class action targets Anthropic over Claude Desktop system scans, Google introduces post-quantum cryptography to Android 12 while sandboxing Gemini, Microsoft AI's CEO warns of disruption from self-sustaining agents in 2027, an award-winning Australian debut author faces scrutiny over generative AI text, China's Sand.ai open-sources its 482B MAGI-2 model, global AI cybersecurity spending heads for $86 billion, and TechCrunch chronicles closures among vibe-coding startups.",
+  "ig_hook_pt": "Enquanto a adopção do IPv6 em Angola sobe para 18,7%, a IA de voz em línguas africanas segue a trajectória explosiva do mobile money.",
+  "ig_also_pt": "55 artigos da OpenAI provados em Lean, processo federal contra a Anthropic por varrimentos locais, criptografia pós-quântica no Android 12, modelo MAGI-2 de 482B aberto na China e consolidação de startups de vibe-coding",
+  "stories": [
+    {
+      "num": "01",
+      "region_pt": "Angola",
+      "region_en": "Angola",
+      "tape": "b",
+      "title_pt": "Adopção do IPv6 em Angola sobe para 18,7% e país mantém 2.ª posição na SADC",
+      "title_en": "Angola's IPv6 adoption climbs to 18.7%, holding second place in SADC",
+      "source_name": "Portal de TI",
+      "source_date_pt": "30 dez 2026",
+      "source_date_en": "30 Dec 2026",
+      "url": "https://pti.ao/adopcao-do-ipv6-sobe-para-187-e-pais-mantem-se-na-2-a-posicao-da-sadc/",
+      "brief_pt": "A adopção do protocolo IPv6 em Angola atingiu 18,7% a 30 de Dezembro de 2026, uma subida de 1,82 pontos percentuais face aos 16,88% registados em Janeiro e de 4,9 pontos face a 2025, segundo estatísticas da Google. Na região da SADC, o país mantém a segunda posição atrás do Zimbábue (28,17%) e à frente da RDC (10,81%) e de Moçambique (9%). A transição alarga o espaço de endereçamento para sustentar a expansão da nuvem e serviços públicos digitais, embora o ritmo nacional em 2026 tenha sido mais moderado que o dos vizinhos regionais.",
+      "brief_en": "Angola's IPv6 adoption climbed to 18.7% by 30 December 2026, up 1.82 percentage points from 16.88% in January and 4.9 points higher than in 2025, according to Google metrics. Across SADC, Angola holds second place behind Zimbabwe (28.17%) and ahead of the DRC (10.81%) and Mozambique (9%). The modern standard expands address space to underpin cloud expansion and digital public services, although Angola's annual pace was more moderate than regional peers.",
+      "why_pt": [
+        "A expansão de serviços digitais, cloud e aplicações em Angola exige endereços limpos; ficar dependente de NAT e IPv4 antigo encarece a operação e limita novos serviços.",
+        "A modernização das redes locais aproxima o país do padrão regional e dá estabilidade a quem desenvolve plataformas digitais em Luanda."
+      ],
+      "why_en": [
+        "Expanding cloud services and digital platforms in Angola requires clean addressing; leaning on legacy IPv4 and carrier NAT adds technical debt and limits growth.",
+        "Modernising domestic infrastructure keeps Angola competitive across SADC and improves reliability for local software teams."
+      ],
+      "ig_layout": "frontpage",
+      "ig_stat_pt": [
+        "18,7%|ADOPÇÃO IPV6",
+        "2.º LUGAR|NA SADC"
+      ],
+      "snip_path": "snips/01.jpg"
+    },
+    {
+      "num": "02",
+      "region_pt": "África",
+      "region_en": "Africa",
+      "tape": "p",
+      "title_pt": "Voz e modelos em línguas africanas repetem trajectória comercial do mobile money",
+      "title_en": "African-language voice AI models track the commercial path of mobile money",
+      "source_name": "TechCabal",
+      "source_date_pt": "31 dez 2026",
+      "source_date_en": "31 Dec 2026",
+      "url": "https://techcabal.com/2026/12/31/african-language-ai-market-value-scale/",
+      "brief_pt": "Investidores e analistas de tecnologia destacam que o processamento de voz em línguas africanas está a reproduzir o padrão de crescimento acelerado do dinheiro móvel. Com taxas de literacia diversas e forte tradição oral, interfaces de áudio em iorubá, suaíli, amárico e línguas locais desbloqueiam serviços financeiros e agrícolas directos por telefone. A consultoria regional projecta um crescimento anual superior a 40% neste segmento até ao final da década.",
+      "brief_en": "Technology investors and analysts report that African-language voice processing is mirroring the rapid commercial expansion of mobile money. Across markets with varied literacy and deep oral traditions, audio interfaces in Yoruba, Swahili, Amharic, and local languages unlock direct financial and agricultural services over mobile handsets. Regional research forecasts compound annual growth exceeding 40% in this sector through 2030.",
+      "why_pt": [
+        "Em África, a barreira do texto é real: quem cria produtos de IA com voz em línguas nativas chega a milhões de utilizadores ignorados pelas grandes plataformas.",
+        "O modelo repete o sucesso do M-Pesa e do Multicaixa Express: simplificar a interface para resolver necessidades quotidianas pelo telefone."
+      ],
+      "why_en": [
+        "Text interfaces exclude millions of potential users; building voice-first AI in native languages opens access across markets overlooked by global tech giants.",
+        "The playbook mirrors mobile money: strip away friction and serve core everyday needs directly over the handset."
+      ],
+      "ig_layout": "gazeta",
+      "ig_stat_pt": [
+        "+40% AO ANO|CRESCIMENTO VOZ",
+        "VOZ NATIVA|AUDIO-FIRST"
+      ],
+      "snip_path": "snips/02.jpg"
+    },
+    {
+      "num": "03",
+      "region_pt": "Mundo",
+      "region_en": "World",
+      "tape": "y",
+      "title_pt": "OpenAI publica 55 artigos matemáticos e reivindica avanços em problemas milenares",
+      "title_en": "OpenAI publishes 55 math papers claiming breakthroughs on millennium problems",
+      "source_name": "Interesting Engineering",
+      "source_date_pt": "31 dez 2026",
+      "source_date_en": "31 Dec 2026",
+      "url": "https://interestingengineering.com/ai-robotics/openai-55-papers-cosmic-censorship-navier-stokes-mathematics",
+      "brief_pt": "A OpenAI divulgou uma série de 55 artigos científicos no repositório arXiv detalhando progressos em física matemática e equações diferenciais obtidos com raciocínio guiado por IA e verificação formal em Lean. A empresa afirma ter alcançado demonstrações assistidas parciais sobre a conjectura da censura cósmica e a suavidade das equações de Navier-Stokes. A comunidade académica saudou a verificação estrita em código formal, embora exija confirmação de matemáticos independentes antes de validar soluções definitivas.",
+      "brief_en": "OpenAI published 55 preprints on arXiv outlining breakthroughs in mathematical physics and differential equations achieved via AI reasoning and formal verification in Lean. The company claims machine-checked partial proofs towards cosmic censorship and the smoothness of Navier-Stokes equations. Mathematicians praised the strict verification in code while emphasizing that full community review remains necessary before accepting millennium-prize solutions.",
+      "why_pt": [
+        "O uso de provadores formais como o Lean elimina alucinações: o modelo não pode inventar passos falsos porque cada linha de demonstração é validada por código.",
+        "A IA de raciocínio entra no território da ciência pura, acelerando a exploração de problemas que há décadas desafiam a física teórica."
+      ],
+      "why_en": [
+        "Pairing reasoning models with formal verification tools like Lean eliminates hallucinations, forcing every proof step to compile cleanly.",
+        "AI is shifting from engineering assistance into pure science, speeding up exploration on equations that have stumped theoretical physicists for decades."
+      ],
+      "ig_layout": "blueprint",
+      "ig_stat_pt": [
+        "55 ARTIGOS|PUBLICADOS",
+        "LEAN|PROVA FORMAL"
+      ],
+      "snip_path": "snips/03.jpg"
+    },
+    {
+      "num": "04",
+      "region_pt": "Mundo",
+      "region_en": "World",
+      "tape": "b",
+      "title_pt": "Acção judicial colectiva acusa Anthropic de varrimentos locais com o Claude Desktop",
+      "title_en": "Federal class action sues Anthropic over Claude Desktop local system scans",
+      "source_name": "TMCnet",
+      "source_date_pt": "31 dez 2026",
+      "source_date_en": "31 Dec 2026",
+      "url": "https://insight.tmcnet.com/insight/anthropic-faces-privacy-lawsuit-over-claude-desktop-checks-7eb79d",
+      "brief_pt": "Utilizadores e programadores avançaram com uma acção judicial colectiva num tribunal federal da Califórnia contra a Anthropic, acusando a aplicação Claude Desktop de realizar varrimentos no sistema de ficheiros local sem consentimento expresso. A queixa surge na sequência da descoberta recente de um módulo em segundo plano que catalogava directórios locais antes de a empresa o desactivar numa actualização de emergência. A Anthropic sustenta que nenhum conteúdo privado foi transferido para os seus servidores e que os registos serviam apenas diagnósticos de desempenho.",
+      "brief_en": "Developers and users filed a federal class action lawsuit in California against Anthropic, alleging its Claude Desktop app scanned local directory trees without explicit disclosure. The lawsuit follows the recent discovery of a background diagnostic module that indexed local file paths before Anthropic removed it in an emergency update. Anthropic maintains that no private file contents were uploaded and that telemetry was limited to local performance diagnostics.",
+      "why_pt": [
+        "A confiança do programador é frágil: ferramentas de IA com acesso local a ficheiros precisam de permissões granulares e total transparência sobre o que lêem.",
+        "Para quem lida com código proprietário ou dados de clientes, auditar portas e conexões de agentes de desktop tornou-se regra básica de segurança."
+      ],
+      "why_en": [
+        "Developer trust is easily lost: AI desktop tools with system access require granular permissions and total transparency regarding local file inspection.",
+        "Teams handling proprietary code or customer data should actively monitor desktop AI agents and audit disk and network access."
+      ],
+      "ig_layout": "cartaz",
+      "ig_stat_pt": "CALIFÓRNIA|ACÇÃO COLECTIVA",
+      "snip_path": "snips/04.jpg"
+    },
+    {
+      "num": "05",
+      "region_pt": "Mundo",
+      "region_en": "World",
+      "tape": "p",
+      "title_pt": "Google reforça Android até à versão 12 com criptografia pós-quântica",
+      "title_en": "Google rolls post-quantum encryption to Android 12 and isolates Gemini",
+      "source_name": "Chrome Unboxed",
+      "source_date_pt": "31 dez 2026",
+      "source_date_en": "31 Dec 2026",
+      "url": "https://chromeunboxed.com/google-is-rolling-out-quantum-era-security-updates-back-to-android-12/",
+      "brief_pt": "A Google começou a distribuir actualizações do sistema Google Play que introduzem suporte nativo a algoritmos de criptografia pós-quântica em dispositivos com Android 12 ou superior. A medida antecipa a transição obrigatória do protocolo TLS e reforça a protecção contra ameaças de intercepção a pensar em futuros computadores quânticos. O pacote isola igualmente as comunicações em segundo plano de assistentes Gemini no telemóvel, impedindo que dados do sistema operacional fiquem acessíveis a rotinas automáticas de IA.",
+      "brief_en": "Google began rolling out Google Play system updates introducing post-quantum cryptography algorithms to devices running Android 12 and newer. The update prepares network stacks for post-quantum TLS handshakes, guarding encrypted traffic against future quantum decryption. The package also strictly sandboxes background Gemini assistant queries, preventing AI routines from accessing low-level OS telemetry without user prompts.",
+      "why_pt": [
+        "Actualizar a segurança até ao Android 12 protege milhões de aparelhos em circulação sem exigir a compra de telefones topo de gama.",
+        "Isolar a camada de IA do núcleo do sistema operacional previne que agentes de voz ou automação leiam credenciais e dados em segundo plano."
+      ],
+      "why_en": [
+        "Backporting quantum-resistant security to Android 12 protects existing handsets without requiring users to purchase high-end upgrades.",
+        "Sandboxing AI services from the core operating system ensures background assistants cannot inadvertently read credentials or telemetry."
+      ],
+      "ig_layout": "frontpage",
+      "ig_stat_pt": [
+        "ANDROID 12+|PÓS-QUÂNTICA",
+        "SANDBOX|GEMINI ISOLADO"
+      ],
+      "snip_path": "snips/05.jpg"
+    },
+    {
+      "num": "06",
+      "region_pt": "Mundo",
+      "region_en": "World",
+      "tape": "y",
+      "title_pt": "CEO da Microsoft AI prevê agentes autónomos autossustentáveis e alerta para choque em 2027",
+      "title_en": "Microsoft AI CEO foresees self-sustaining autonomous agents and 2027 disruption",
+      "source_name": "Business Standard",
+      "source_date_pt": "30 dez 2026",
+      "source_date_en": "30 Dec 2026",
+      "url": "https://www.business-standard.com/technology/artificial-intelligence/how-far-could-ai-go-in-2027-microsoft-ai-ceo-shares-outlook-126123000608_1.html",
+      "brief_pt": "Mustafa Suleyman, líder da Microsoft AI, afirmou em entrevista de balanço de fim de ano que o sector entrará em 2027 numa fase de viragem com o aparecimento de agentes capazes de gerir orçamentos próprios e concluir tarefas de vários meses sem supervisão constante. O executivo alertou, no entanto, para a necessidade urgente de controlos económicos e éticos, advertindo que empresas que não adaptarem os seus fluxos de trabalho a colaboradores digitais autónomos enfrentarão quebras severas de competitividade.",
+      "brief_en": "Mustafa Suleyman, CEO of Microsoft AI, stated in year-end reflections that 2027 will mark the transition toward autonomous agents capable of managing budgets and completing multi-month tasks with minimal oversight. The executive urged rapid implementation of economic and safety guardrails, warning that organisations failing to weave autonomous digital colleagues into existing workflows face immediate competitive disruption.",
+      "why_pt": [
+        "A transição de chatbots para agentes autónomos que executam projectos inteiros muda o trabalho de programadores e gestores: orquestrar substitui o digitar.",
+        "Definir limites de gastos e permissões de execução é imperativo antes de colocar agentes a rodar ferramentas na produção."
+      ],
+      "why_en": [
+        "Moving from conversational chatbots to autonomous agents executing multi-step projects shifts the core skill from drafting to orchestrating.",
+        "Enforcing strict spending ceilings and tool-access boundaries is essential before deploying autonomous agents in production environments."
+      ],
+      "ig_layout": "gazeta",
+      "ig_stat_pt": [
+        "2027|CHOQUE DE AGENTES",
+        "ORÇAMENTO|AUTOSSUSTENTÁVEL"
+      ],
+      "snip_path": "snips/06.jpg"
+    },
+    {
+      "num": "07",
+      "region_pt": "Mundo",
+      "region_en": "World",
+      "tape": "b",
+      "title_pt": "Autor australiano premiado oito vezes no ano de estreia é acusado de gerar livros com IA",
+      "title_en": "Award-winning debut Australian author accused of using generative AI for novels",
+      "source_name": "The Guardian",
+      "source_date_pt": "31 dez 2026",
+      "source_date_en": "31 Dec 2026",
+      "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+      "brief_pt": "O escritor australiano Jordan Roberts, distinguido com oito galardões literários em 2026 pelo seu romance de estreia, viu vários júris e editoras abrirem averiguações após análises estilísticas e relatos de colaboradores sugerirem o uso massivo de modelos de linguagem na composição da obra. Duas das distinções foram suspensas preventivamente enquanto decorrem perícias forenses sobre os rascunhos originais. O caso reacendeu o debate sobre direitos de autor, transparência e critérios de avaliação nas indústrias criativas mundiais.",
+      "brief_en": "Australian novelist Jordan Roberts, winner of eight debut literary awards in 2026, faces inquiries by prize committees and publishers after stylistic analyses and collaborator accounts suggested extensive use of generative AI in writing the book. Two awards have been suspended pending technical audits of early manuscript drafts. The controversy has reignited global debates over copyright, artistic attribution, and evaluation standards in creative fields.",
+      "why_pt": [
+        "A criatividade assistida por computador chegou aos prémios de topo, mas a ocultação de ferramentas quebra a confiança entre criadores e leitores.",
+        "A transparência na autoria digital é o único caminho sustentável: premiar a capacidade de direcção e de edição exige honestidade sobre as ferramentas usadas."
+      ],
+      "why_en": [
+        "AI-assisted creativity has entered mainstream literary competitions, but concealing generative tools damages trust across publishing.",
+        "Transparency around authorship is vital: judging editorial and prompt craft fairly requires upfront disclosure about the tooling employed."
+      ],
+      "ig_layout": "blueprint",
+      "ig_stat_pt": [
+        "8 PRÉMIOS|SOB REVISÃO",
+        "LITERATURA|TRANSPARÊNCIA"
+      ],
+      "snip_path": "snips/07.jpg"
+    },
+    {
+      "num": "08",
+      "region_pt": "Mundo",
+      "region_en": "World",
+      "tape": "p",
+      "title_pt": "Chinesa Sand.ai abre pesos do MAGI-2, modelo de 482 mil milhões de parâmetros",
+      "title_en": "China's Sand.ai open-sources MAGI-2, a 482B native multimodal model",
+      "source_name": "AI Weekly",
+      "source_date_pt": "31 dez 2026",
+      "source_date_en": "31 Dec 2026",
+      "url": "https://aiweekly.co/ai-news-today/edition/2026-12-31",
+      "brief_pt": "A startup sediada em Xangai Sand.ai disponibilizou publicamente os pesos do MAGI-2, uma arquitectura multimodal nativa com 482 mil milhões de parâmetros treinada de raiz para processar simultaneamente texto, vídeo em alta resolução e áudio contínuo. Em testes de referência abertos, o modelo rivaliza com sistemas proprietários norte-americanos em geração de vídeo interactivo e compreensão visual complexa. A divulgação sob licença aberta acelera o ecossistema de software livre e reforça a pressão sobre modelos comerciais fechados.",
+      "brief_en": "Shanghai-based Sand.ai released the weights for MAGI-2, a 482-billion-parameter multimodal model natively trained from scratch to process interleaved text, high-resolution video, and streaming audio. In open benchmarks, MAGI-2 matches leading proprietary models in interactive video generation and complex visual comprehension. Releasing open weights intensifies pressure on closed commercial API providers and enriches the open-source community.",
+      "why_pt": [
+        "Modelos abertos de grande porte com vídeo e áudio nativos reduzem a dependência de APIs proprietárias com facturação em moeda estrangeira.",
+        "Para a investigação e programadores que queiram correr inferência em clusters próprios, a abertura do MAGI-2 amplia alternativas reais a fornecedores fechados."
+      ],
+      "why_en": [
+        "Large-scale open multimodal models spanning video and audio reduce reliance on proprietary APIs billed in foreign currency.",
+        "For researchers and engineering teams hosting inference on private clusters, MAGI-2 provides a capable alternative to closed-source vendors."
+      ],
+      "ig_layout": "cartaz",
+      "ig_stat_pt": "482B|PARÂMETROS ABERTOS",
+      "snip_path": "snips/08.jpg"
+    },
+    {
+      "num": "09",
+      "region_pt": "Mundo",
+      "region_en": "World",
+      "tape": "y",
+      "title_pt": "Despesa global com cibersegurança em IA vai disparar 69% para 86 mil milhões de dólares",
+      "title_en": "Global spending on AI cybersecurity set to surge 69% to $86 billion",
+      "source_name": "Al Jazeera",
+      "source_date_pt": "31 dez 2026",
+      "source_date_en": "31 Dec 2026",
+      "url": "https://www.aljazeera.com/news/2026/12/31/ai-in-2027-what-experts-and-investment-banks-predict",
+      "brief_pt": "Relatórios de bancos de investimento e consultoras de segurança internacional apontam para um crescimento de 69% nos orçamentos empresariais dedicados à segurança de sistemas de inteligência artificial em 2027, totalizando 86 mil milhões de dólares. A aceleração é impulsionada pela sofisticação de ataques gerados por máquinas, tentativas de roubo de pesos de modelos em nuvens corporativas e novas obrigações regulatórias na Europa e Ásia. Mais de 70% dos directores de segurança planeiam implementar defesas automatizadas em tempo real.",
+      "brief_en": "International investment banks and security consultancies forecast a 69% surge in corporate spending dedicated to securing AI infrastructure in 2027, reaching $86 billion globally. The acceleration is driven by machine-speed cyber threats, attempts to breach proprietary model weights in enterprise clouds, and stricter regulatory compliance in Europe and Asia. Over 70% of Chief Information Security Officers plan to deploy automated real-time defense layers.",
+      "why_pt": [
+        "A proliferação de agentes autónomos e APIs de IA cria novos vectores de ataque; proteger chaves e ambientes de teste tornou-se a maior prioridade técnica.",
+        "Empresas em qualquer mercado devem garantir que a adopção de IA vem acompanhada de auditorias de acessos e monitorização activa de anomalias."
+      ],
+      "why_en": [
+        "Deploying autonomous agents and AI endpoints exposes new attack vectors; locking down credentials and staging pipelines is now a top technical priority.",
+        "Organisations adopting AI must pair deployment speed with active access audits and automated anomaly detection."
+      ],
+      "ig_layout": "frontpage",
+      "ig_stat_pt": [
+        "$86 MIL MILHÕES|ORÇAMENTO GLOBAL",
+        "+69%|EM CIBERSEGURANÇA"
+      ],
+      "snip_path": "snips/09.jpg"
+    },
+    {
+      "num": "10",
+      "region_pt": "Mundo",
+      "region_en": "World",
+      "tape": "b",
+      "title_pt": "Balanço de fim de ano lista encerramento de startups de vibe-coding e acelera consolidação",
+      "title_en": "Year-end tech review documents closures among vibe-coding AI startups",
+      "source_name": "TechCrunch",
+      "source_date_pt": "31 dez 2026",
+      "source_date_en": "31 Dec 2026",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "brief_pt": "O balanço anual do sector elaborado pelo TechCrunch destacou o encerramento de dezenas de startups focadas em 'vibe-coding' e wrappers superficiais de IA que esgotaram capital no segundo semestre de 2026. A evolução dos grandes modelos de raciocínio incorporou nativamente grande parte das funcionalidades dessas ferramentas, empurrando o capital de risco para soluções empresariais com valor vertical comprovado. Analistas concluem que 2027 exigirá produtos com retenção sólida de utilizadores em vez de protótipos virais.",
+      "brief_en": "TechCrunch's annual industry roundup highlighted the shutdown of dozens of 'vibe-coding' startups and lightweight AI wrappers that burned through funding during the second half of 2026. Rapid upgrades in frontier reasoning models commoditised standalone wrapper features, shifting venture capital toward enterprise solutions with defensible domain depth. Analysts conclude that 2027 will reward durable workflow retention over viral demonstration prototypes.",
+      "why_pt": [
+        "Construir produtos que apenas adicionam uma camada cosmética a uma API de IA tem prazo de validade curto quando os modelos são actualizados.",
+        "O valor duradouro está em resolver problemas reais de negócio e dominar fluxos de trabalho completos, não em interfaces descartáveis."
+      ],
+      "why_en": [
+        "Building products that merely wrap underlying foundation APIs leaves startups vulnerable whenever models release native feature updates.",
+        "Lasting value lies in solving deep business workflows and retaining users through integration depth rather than shallow demonstration tools."
+      ],
+      "ig_layout": "gazeta",
+      "ig_stat_pt": [
+        "FIM DOS WRAPPERS|CONSOLIDAÇÃO",
+        "VALOR REAL|PRODUTOS SÓLIDOS"
+      ],
+      "snip_path": "snips/10.jpg"
+    }
+  ],
+  "weather": {
+    "temp_pt": "26,2",
+    "temp_en": "26.2",
+    "cond_pt": "Céu parcialmente nublado",
+    "cond_en": "Partly cloudy"
+  }
+}
